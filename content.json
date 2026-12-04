@@ -157,7 +157,7 @@
         "image": "images/sample/sample1.png",
         "name": { "ko": "갸루 샘플", "ja": "ガルサンプル", "en": "Gyaru sample" },
         "price": 0,
-        "status": "sale",
+        "status": "upcoming",
         "desc": {
           "ko": "리거 Eyin님과 작업하는 구매가능한 샘플모델입니다. 가격은 문의주세요! ",
           "ja": "リガーのEyin様と作業している購入可能なサンプルモデルです。 価格はお問い合わせください！",
