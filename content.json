@@ -33,7 +33,7 @@
       "en": "I focus on 1 client per month. Please refer to the slot status below. Slots are confirmed in order of payment completion, and work begins sequentially as previous projects finish. Please note a 10% cancellation fee applies."
     },
     "slots": [
-      { "month": "1", "status": "open", "label": "OPEN" },
+      { "month": "1", "status": "closed", "label": "CLOSED" },
       { "month": "2", "status": "open", "label": "OPEN" },
       { "month": "3", "status": "open", "label": "OPEN" },
       { "month": "4", "status": "open", "label": "OPEN" },
