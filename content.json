@@ -167,7 +167,7 @@
     ]
   },
   "event": {
-    "visibility": "open",
+    "visibility": "closed",
     "title": { "ko": "진행 중인 이벤트", "ja": "開催中のイベント", "en": "Ongoing Event" },
     "cardLabel": { "ko": "이벤트", "ja": "イベント", "en": "Event" },
     "status": { "ko": "진행중", "ja": "開催中", "en": "Active" },
