@@ -33,7 +33,7 @@
       "en": "I focus on 1 client per month. Please refer to the slot status below. Slots are confirmed in order of payment completion, and work begins sequentially as previous projects finish. Please note a 10% cancellation fee applies."
     },
     "slots": [
-      { "month": "1", "status": "closed", "label": "CLOSED" },
+      { "month": "1", "status": "open", "label": "OPEN" },
       { "month": "2", "status": "open", "label": "OPEN" },
       { "month": "3", "status": "open", "label": "OPEN" },
       { "month": "4", "status": "open", "label": "OPEN" },
@@ -167,14 +167,14 @@
     ]
   },
   "event": {
-    "visibility": "closed",
+    "visibility": "open",
     "title": { "ko": "진행 중인 이벤트", "ja": "開催中のイベント", "en": "Ongoing Event" },
     "cardLabel": { "ko": "이벤트", "ja": "イベント", "en": "Event" },
     "status": { "ko": "진행중", "ja": "開催中", "en": "Active" },
     "type": { "ko": "재정비 기념 할인 이벤트", "ja": "リニューアル記念割引イベント", "en": "Renewal Discount Event" },
     "period": { "ko": "1월 슬롯 마감시 까지", "ja": "1月スロット締切まで", "en": "Until October slots close" },
-    "oldPrice": 1300000,
-    "discount":,
+    "oldPrice": 1200000,
+    "discount": -100000,
     "guides": {
       "ko": [
         "가격, 이벤트 - 프리퀄 두상 그림 서비스 이벤트",
@@ -707,7 +707,7 @@
       {
         "title": { "ko": "이벤트 전신 아바타 일러스트", "ja": "全身アバターイラスト", "en": "Full Body Avatar Illustration" },
         "description": { "ko": "표정 3개, 시안 2개, 파츠분리", "ja": "表情3種、ラフ2案、パーツ分け", "en": "3 expressions, 2 drafts, part separation" },
-        "price": 1300000,
+        "price": 1100000,
         "outputLabel": "전신 아바타 일러스트 (표정 3개 포함)"
       },
       {
