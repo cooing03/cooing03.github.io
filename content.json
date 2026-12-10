@@ -44,7 +44,7 @@
       { "month": "9", "status": "open", "label": "OPEN" },
       { "month": "10", "status": "closed", "label": "CLOSED" },
       { "month": "11", "status": "closed", "label": "CLOSED" },
-      { "month": "12", "status": "closed", "label": "CLOSED" }
+      { "month": "12", "status": "open", "label": "OPEN" }
     ]
   },
   "posters": [
@@ -106,12 +106,12 @@
     }
   ],
   "videos": [
-    { "id": "9Ehdze8WTd8", "title": "sample1", "badge": "none" },
-    { "id": "B7JMb4uTo_A", "title": "sample2", "badge": "none" },
-    { "id": "6P7JwsZntds", "title": "sample3", "badge": "none" },
-    { "id": "nKnbNQM_E6Y", "title": "sample4", "badge": "none" },
-    { "id": "f5IkGsf18_4", "title": "sample5", "badge": "none" },
-    { "id": "_kCC3AsMIvw", "title": "sample6", "badge": "none" }
+    { "id": "B7JMb4uTo_A", "title": "sample1", "badge": "none" },
+    { "id": "nKnbNQM_E6Y", "title": "sample2", "badge": "none" },
+    { "id": "u9pkq4Gwj9c", "title": "sample3", "badge": "none" },
+    { "id": "6W68Cqy4hR4", "title": "sample4", "badge": "none" },
+    { "id": "GSNXmsDC6VY", "title": "sample5", "badge": "none" },
+    { "id": "zM50eZXTxVY", "title": "sample6", "badge": "none" }
   ],
   "samples": {
     "expressions": [
@@ -157,24 +157,24 @@
         "image": "images/sample/sample1.png",
         "name": { "ko": "갸루 샘플", "ja": "ガルサンプル", "en": "Gyaru sample" },
         "price": 0,
-        "status": "upcoming",
+        "status": "sale",
         "desc": {
-          "ko": "리거 Eyin님과 작업하는 구매가능한 샘플모델입니다. 가격은 문의주세요! ",
-          "ja": "リガーのEyin様と作業している購入可能なサンプルモデルです。 価格はお問い合わせください！",
+          "ko": "리거 Erin님과 작업하는 구매가능한 샘플모델입니다. 가격은 문의주세요! ",
+          "ja": "リガーのErin様と作業している購入可能なサンプルモデルです。 価格はお問い合わせください！",
           "en": "This is a sample model available for purchase, created in collaboration with Reggert Erin. Please inquire about the price!"
         }
       }
     ]
   },
   "event": {
-    "visibility": "open",
+    "visibility": "closed",
     "title": { "ko": "진행 중인 이벤트", "ja": "開催中のイベント", "en": "Ongoing Event" },
     "cardLabel": { "ko": "이벤트", "ja": "イベント", "en": "Event" },
     "status": { "ko": "진행중", "ja": "開催中", "en": "Active" },
     "type": { "ko": "재정비 기념 할인 이벤트", "ja": "リニューアル記念割引イベント", "en": "Renewal Discount Event" },
-    "period": { "ko": "1월 슬롯 마감시 까지", "ja": "1月スロット締切まで", "en": "Until October slots close" },
+    "period": { "ko": "10월 슬롯 마감시 까지", "ja": "10月スロット締切まで", "en": "Until October slots close" },
     "oldPrice": 1200000,
-    "discount": -100000,
+    "discount": -200000,
     "guides": {
       "ko": [
         "가격, 이벤트 - 프리퀄 두상 그림 서비스 이벤트",
@@ -316,19 +316,19 @@
         "type": "default",
         "items": {
           "ko": [
-            "1. 기본 제작 사이즈 및 해상도는 세로 7000px / 300dpi입니다.",
+            "1. 기본 제작 사이즈 및 해상도는 세로 5000px / 300dpi입니다.",
             "2. 기본 표정 3종이 포함됩니다.",
             "3. 추가 표정 및 추가 파츠는 별도의 비용이 발생합니다.",
             "4. 복잡한 의상, 장식, 소품 등은 작업 난이도에 따라 추가 비용이 발생할 수 있습니다."
           ],
           "ja": [
-            "1. 基本制作サイズおよび解像度は縦7000px / 300dpiです。",
+            "1. 基本制作サイズおよび解像度は縦5000px / 300dpiです。",
             "2. 基本表情3種が含まれます。",
             "3. 追加表情および追加パーツは別途料金が発生します。",
             "4. 複雑な衣装、装飾、小物などは作業難易度に応じて追加料金が発生する場合があります。"
           ],
           "en": [
-            "1. Default canvas resolution is 7000px height / 300dpi.",
+            "1. Default canvas resolution is 5000px height / 300dpi.",
             "2. Includes 3 basic facial expressions.",
             "3. Extra expressions and parts incur additional fees.",
             "4. Complex outfits, ornaments, or props may incur extra fees depending on complexity."
@@ -491,7 +491,7 @@
       "id": "nekonova",
       "name": { "ko": "네코노바", "ja": "ネコノバ", "en": "Nekonova" },
       "img": "images/artist/artist1.png",
-      "discount": -100000,
+      "discount": -50000,
       "applyTitle": { "ko": "네코노바 작가님 - 일러스트 할인", "ja": "ネコノバ様 - イラスト割引", "en": "Nekonova - Illustration Discount" },
       "outputLabel": "네코노바 작가님 - 일러스트 할인",
       "desc": {
@@ -705,9 +705,9 @@
     },
     "baseOptions": [
       {
-        "title": { "ko": "이벤트 전신 아바타 일러스트", "ja": "全身アバターイラスト", "en": "Full Body Avatar Illustration" },
+        "title": { "ko": "전신 아바타 일러스트", "ja": "全身アバターイラスト", "en": "Full Body Avatar Illustration" },
         "description": { "ko": "표정 3개, 시안 2개, 파츠분리", "ja": "表情3種、ラフ2案、パーツ分け", "en": "3 expressions, 2 drafts, part separation" },
-        "price": 1100000,
+        "price": 1200000,
         "outputLabel": "전신 아바타 일러스트 (표정 3개 포함)"
       },
       {
