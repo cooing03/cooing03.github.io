@@ -174,7 +174,7 @@
     "type": { "ko": "재정비 기념 할인 이벤트", "ja": "リニューアル記念割引イベント", "en": "Renewal Discount Event" },
     "period": { "ko": "1월 슬롯 마감시 까지", "ja": "1月スロット締切まで", "en": "Until October slots close" },
     "oldPrice": 1300000,
-    "discount": ,
+    "discount":,
     "guides": {
       "ko": [
         "가격, 이벤트 - 프리퀄 두상 그림 서비스 이벤트",
