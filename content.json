@@ -173,7 +173,7 @@
     "status": { "ko": "진행중", "ja": "開催中", "en": "Active" },
     "type": { "ko": "재정비 기념 할인 이벤트", "ja": "リニューアル記念割引イベント", "en": "Renewal Discount Event" },
     "period": { "ko": "1월 슬롯 마감시 까지", "ja": "1月スロット締切まで", "en": "Until January slots close" },
-    "oldPrice": 1300000,
+    "oldPrice": 1400000,
     "discount": 0,
     "guides": {
       "ko": [
