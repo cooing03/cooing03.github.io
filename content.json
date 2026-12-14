@@ -523,7 +523,7 @@
       "applyTitle": { "ko": "Eryn 작가님 - 일러스트 할인 및 추가표정 2", "ja": "Eryn様 - イラスト割引＋追加表情2", "en": "Eryn - Discount + 2 Extra Expressions" },
       "outputLabel": "Eryn 작가님 - 일러스트 할인 및 추가표정 2(표정 총 5개)",
       "desc": {
-        "ko": "리깅 5만원 할인 + 추가표정2\n일러 {discount_abs} 할인 + 추가표정 2 (표정 총 5개)",
+        "ko": "리깅 10만원 할인 + 추가표정2\n일러 {discount_abs} 할인 + 추가표정 2 (표정 총 5개)",
         "ja": "モデリング5万ウォン割引 + 追加表情2\nイラスト{discount_abs}割引 + 追加表情2（表情計5種）",
         "en": "Rigging ₩50,000 off + 2 extra expressions\nIllustration {discount_abs} off + 2 extra expressions (5 total)"
       },
