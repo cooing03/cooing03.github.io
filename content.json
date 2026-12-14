@@ -519,7 +519,7 @@
       "id": "eryn",
       "name": { "ko": "Eryn", "ja": "Eryn", "en": "Eryn" },
       "img": "images/artist/artist3.png",
-      "discount": -50000,
+      "discount": -100000,
       "applyTitle": { "ko": "Eryn 작가님 - 일러스트 할인 및 추가표정 2", "ja": "Eryn様 - イラスト割引＋追加表情2", "en": "Eryn - Discount + 2 Extra Expressions" },
       "outputLabel": "Eryn 작가님 - 일러스트 할인 및 추가표정 2(표정 총 5개)",
       "desc": {
