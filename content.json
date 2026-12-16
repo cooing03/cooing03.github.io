@@ -612,6 +612,20 @@
         "en": "Mutual {discount_abs} discount"
       },
       "link": "https://artmug.kr/m/index.php?channel=view&uid=55643"
+    },
+    {
+      "id": "Peeenie",
+      "name": { "ko": "피니", "ja": "フィニ", "en": "Peeenie" },
+      "img": "images/artist/artist10.png",
+      "discount": -100000,
+      "applyTitle": { "ko": "피니 작가님 - 일러스트 할인", "ja": "フィニ - イラスト割引", "en": "Peeenie - Illustration Discount" },
+      "outputLabel": "피니 작가님 - 일러스트 할인",
+      "desc": {
+        "ko": "일러 {discount_abs} 할인\n리깅 5만원 할인",
+        "ja": "イラスト{discount_abs}割引\nモデリング5万ウォン割引",
+        "en": "Illustration {discount_abs} off\nRigging ₩50,000 off"
+      },
+      "link": "https://artmug.kr/index.php?channel=view&uid=42192"
     }
   ],
   "menu": {
