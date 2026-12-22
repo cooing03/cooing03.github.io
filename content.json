@@ -156,7 +156,7 @@
         "no": "NO.1",
         "image": "images/sample/sample1.png",
         "name": { "ko": "저주인형 샘플", "ja": "ガルサンプル", "en": "Gyaru sample" },
-        "price": 0,
+        "price": "가격 문의",
         "status": "sale",
         "desc": {
           "ko": "리거 kua님과 작업하는 구매가능한 샘플모델입니다. 가격은 문의주세요! ",
