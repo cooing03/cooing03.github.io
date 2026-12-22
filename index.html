@@ -1196,7 +1196,7 @@ select.inp { appearance: none; -webkit-appearance: none; padding-right: 44px; cu
     $('#saleGrid').innerHTML = items.map(function (it) {
       var up = it.status === 'upcoming', sale = it.status === 'sale', name = L(it.name);
       var b = up ? '<span class="badge badge--soon">' + esc(T('badge_soon')) + '</span>' : sale ? '<span class="badge">' + esc(T('badge_sale')) + '</span>' : '<span class="badge badge--sold">' + esc(T('badge_sold')) + '</span>';
-      var imgHtml = (up || !it.image)
+      var imgHtml = !it.image
         ? '<div class="sc__soon" aria-hidden="true"></div>'
         : '<img src="' + esc(it.image) + '" alt="' + esc(name) + '" loading="lazy" data-gallery="sale" data-idx="' + (saleIdx++) + '">';
       var priceStr = (typeof it.price === 'number' && it.price > 0) ? formatPrice(it) : (typeof it.price === 'string' ? it.price : '');
