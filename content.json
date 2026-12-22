@@ -85,7 +85,7 @@
     },
     {
       "no": "NO.6",
-      "name": { "ko": "구공일", "ja": "クゴンイル", "en": "901" },
+      "name": { "ko": "협업모델", "ja": "クゴンイル", "en": "901" },
       "image": "images/poster/poster6.png",
       "forSale": false,
       "gender": "f"
