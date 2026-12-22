@@ -626,6 +626,20 @@
         "en": "Illustration {discount_abs} off\nRigging ₩50,000 off"
       },
       "link": "https://artmug.kr/index.php?channel=view&uid=42192"
+    },
+    {
+      "id": "Andy",
+      "name": { "ko": "앤디", "ja": "アンディ", "en": "Andy" },
+      "img": "images/artist/artist11.png",
+      "discount": -100000,
+      "applyTitle": { "ko": "앤디 작가님 - 상호 할인", "ja": "アンディ - 相互割引", "en": "Andy - Mutual Discount" },
+      "outputLabel": "앤디 작가님 - 상호 할인",
+      "desc": {
+        "ko": "상호 {discount_abs} 할인\n협업 리깅 우선 작업",
+        "ja": "相互{discount_abs}割引\n協業リギング優先作業",
+        "en": "Mutual {discount_abs} discount\nCollaborative rigging priority work"
+      },
+      "link": "https://artmug.kr/index.php?channel=view&uid=51376"
     }
   ],
   "menu": {
