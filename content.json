@@ -1,928 +1,1567 @@
-{
-  "intro": {
-    "greeting": {
-      "ko": "안녕하세요! Live2D 일러스트레이터 cooing입니다.",
-      "ja": "こんにちは！Live2Dイラストレーターのcooingです。",
-      "en": "Hello! I am Live2D illustrator cooing."
-    },
-    "paragraphs": {
-      "ko": [
-        "깔끔하고 섬세한 표현을 바탕으로 미소녀 미소년부터 마스코트 캐릭터를 매력적인 분위기로 일러스트를 작업하고 있습니다.",
-        "비주얼 캐릭터와 맞춤 분위기 일러스트를 진행하며, 캐릭터의 매력을 최대한 살릴 수 있도록 최소 평균 400개 이상으로 디자인 단계까지 꼼꼼하게 작업합니다.",
-        "작업 과정에서는 충분한 소통을 통해 의뢰자님의 원하는 방향을 최대한 반영하고자 노력하고 있습니다. 소중한 캐릭터를 맡겨주신 만큼 책임감을 가지고 작업하겠습니다. 감사합니다!"
-      ],
-      "ja": [
-        "繊細で洗練された表現をベースに、美少女・美少年からマスコットキャラクターまで魅力的な雰囲気のイラストを制作しています。",
-        "キャラクターのビジュアルに合わせた雰囲気づくりを大切にし、魅力を最大限に引き出すため、250パーツ以上の細かなパーツ分けとデザイン段階まで丁寧に仕上げます。",
-        "制作過程では十分なコミュニケーションを通じて、ご依頼主様のご希望を最大限反映できるよう努めています。大切なキャラクターをお任せいただく分、誠意と責任を持って制作いたします。よろしくお願いいたします！"
-      ],
-      "en": [
-        "Based on clean and detailed rendering, I create charming illustrations ranging from bishoujo/bishounen to mascot characters.",
-        "I focus on matching the atmosphere to your character's visual identity, carefully crafting from the design stage with at least 250+ separated parts to maximize their charm.",
-        "Throughout the process, I strive to reflect your vision through thorough communication. I will work with sincerity and responsibility on your precious character. Thank you!"
-      ]
-    },
-    "slotTitle": {
-      "ko": "작업 슬롯 현황",
-      "ja": "作業スロット状況",
-      "en": "Commission Slot Status"
-    },
-    "slotNotice": {
-      "ko": "매월 1명 인원만 집중하여 작업을 진행하고 있으며, 아래 슬롯 현황을 참고해 주시기 바랍니다. 결제 완료 순으로 슬롯이 최종 확정되며, 앞선 작업이 마무리되는 대로 순차적으로 시작됩니다. 예약 파기시 위약금 10%가 부가되니 참고부탁드립니다.",
-      "ja": "毎月1名様に集中して制作を進めております。以下のスロット状況をご確認ください。お支払い完了順にスロットが最終確定し、前の作業が完了次第順次開始いたします。予約キャンセル時は10%のキャンセル料が発生しますのでご了承ください。",
-      "en": "I focus on 1 client per month. Please refer to the slot status below. Slots are confirmed in order of payment completion, and work begins sequentially as previous projects finish. Please note a 10% cancellation fee applies."
-    },
-    "slots": [
-      { "month": "1", "status": "closed", "label": "CLOSED" },
-      { "month": "2", "status": "open", "label": "OPEN" },
-      { "month": "3", "status": "open", "label": "OPEN" },
-      { "month": "4", "status": "open", "label": "OPEN" },
-      { "month": "5", "status": "open", "label": "OPEN" },
-      { "month": "6", "status": "open", "label": "OPEN" },
-      { "month": "7", "status": "open", "label": "OPEN" },
-      { "month": "8", "status": "open", "label": "OPEN" },
-      { "month": "9", "status": "open", "label": "OPEN" },
-      { "month": "10", "status": "open", "label": "OPEN" },
-      { "month": "11", "status": "open", "label": "OPEN" },
-      { "month": "12", "status": "open", "label": "OPEN" }
-    ]
-  },
-  "posters": [
-    {
-      "no": "NO.1",
-      "name": { "ko": "빈터", "ja": "ヴィンター", "en": "Vinter" },
-      "image": "images/poster/poster1.png",
-      "forSale": false,
-      "gender": "m"
-    },
-    {
-      "no": "NO.2",
-      "name": { "ko": "박유넬", "ja": "パク・ユネル", "en": "Park Yunel" },
-      "image": "images/poster/poster2.png",
-      "forSale": false,
-      "gender": "m"
-    },
-    {
-      "no": "NO.3",
-      "name": { "ko": "쿠잉", "ja": "クイン", "en": "Kuing" },
-      "image": "images/poster/poster3.png",
-      "forSale": false,
-      "gender": "f"
-    },
-    {
-      "no": "NO.4",
-      "name": { "ko": "엔서스", "ja": "エンサス", "en": "Ensus" },
-      "image": "images/poster/poster4.png",
-      "forSale": false,
-      "gender": "m"
-    },
-    {
-      "no": "NO.5",
-      "name": { "ko": "몽냐", "ja": "モンニャ", "en": "Mongnya" },
-      "image": "images/poster/poster5.png",
-      "forSale": false,
-      "gender": "f"
-    },
-    {
-      "no": "NO.6",
-      "name": { "ko": "협업모델", "ja": "クゴンイル", "en": "901" },
-      "image": "images/poster/poster6.png",
-      "forSale": false,
-      "gender": "f"
-    },
-    {
-      "no": "NO.7",
-      "name": { "ko": "샘플", "ja": "サンプル", "en": "Sample" },
-      "image": "images/poster/poster7.png",
-      "forSale": false,
-      "gender": "f"
-    },
-    {
-      "no": "NO.8",
-      "name": { "ko": "네네", "ja": "ネネ", "en": "Nene" },
-      "image": "images/poster/poster8.png",
-      "forSale": false,
-      "gender": "f"
-    }
-  ],
-  "videos": [
-    { "id": "_kCC3AsMIvw", "title": "sample1", "badge": "none" },
-    { "id": "B7JMb4uTo_A", "title": "sample2", "badge": "none" },
-    { "id": "6P7JwsZntds", "title": "sample3", "badge": "none" },
-    { "id": "nKnbNQM_E6Y", "title": "sample4", "badge": "none" },
-    { "id": "f5IkGsf18_4", "title": "sample5", "badge": "none" },
-    { "id": "9Ehdze8WTd8", "title": "sample6", "badge": "none" }
-  ],
-  "samples": {
-    "expressions": [
-      { "no": "No.1", "image": "images/face/face1.png", "name": { "ko": "헤롱 표정", "ja": "ぐるぐる目", "en": "Dizzy Expression" } },
-      { "no": "No.2", "image": "images/face/face2.png", "name": { "ko": "죽은 눈 표정", "ja": "ジト目・ハイライトオフ", "en": "Deadpan Eyes" } },
-      { "no": "No.3", "image": "images/face/face3.png", "name": { "ko": "질색 표정", "ja": "嫌悪の表情", "en": "Disgusting expression" } },
-      { "no": "No.4", "image": "images/face/face4.png", "name": { "ko": "띠용 표정", "ja": "ぽかんとした表情", "en": "Surprise expression" } },
-      { "no": "No.5", "image": "images/face/face5.png", "name": { "ko": "반짝 표정", "ja": "キラキラした表情", "en": "Sparkling expression" } },
-      { "no": "No.6", "image": "images/face/face6.png", "name": { "ko": "피식 표정", "ja": "くすりとした表情", "en": "Smirking expression" } }
-    ],
-    "designs": [
-      {
-        "no": "No.1",
-        "image": "images/design/design1.png",
-        "name": { "ko": "design one", "ja": "design one", "en": "design one" },
-        "desc": { "ko": "협업 샘플 제작 예정입니다.", "ja": "コラボサンプル制作予定です。", "en": "Collab sample coming soon." }
-      },
-      {
-        "no": "No.2",
-        "image": "images/design/design3.png",
-        "name": { "ko": "design two", "ja": "design two", "en": "design two" },
-        "desc": { "ko": "협업 샘플 제작 예정입니다.", "ja": "コラボサンプル制作予定です。", "en": "Collab sample coming soon." }
-      },
-      {
-        "no": "No.3",
-        "image": "images/design/design4.png",
-        "name": { "ko": "design three", "ja": "design three", "en": "design three" },
-        "desc": { "ko": "협업 샘플 제작 예정입니다.", "ja": "コラボサンプル制作予定です。", "en": "Collab sample coming soon." }
-      }
-    ]
-  },
-  "saleModels": {
-    "title": { "ko": "판매 모델", "ja": "販売モデル", "en": "Models for Sale" },
-    "subtitle": {
-      "ko": "현재 판매 중인 모델입니다. 클릭하여 자세히 확인하세요.",
-      "ja": "現在販売中のモデルです。クリックして詳細をご確認ください。",
-      "en": "Models currently available for purchase. Click to view details."
-    },
-    "items": [
-      
-      {
-        "no": "NO.1",
-        "image": "images/sample/sample1.png",
-        "name": { "ko": "저주인형 샘플", "ja": "ガルサンプル", "en": "Gyaru sample" },
-        "price": "가격 문의",
-        "status": "sale",
-        "desc": {
-          "ko": "리거 kua님과 작업하는 구매가능한 샘플모델입니다. 가격은 문의주세요! ",
-          "ja": "リガーのkua様と作業している購入可能なサンプルモデルです。 価格はお問い合わせください！",
-          "en": "This is a sample model available for purchase, created in collaboration with Reggert kua. Please inquire about the price!"
-        }
-      }
-    ]
-  },
-  "event": {
-    "visibility": "closed",
-    "title": { "ko": "진행 중인 이벤트", "ja": "開催中のイベント", "en": "Ongoing Event" },
-    "cardLabel": { "ko": "이벤트", "ja": "イベント", "en": "Event" },
-    "status": { "ko": "진행중", "ja": "開催中", "en": "Active" },
-    "type": { "ko": "재정비 기념 할인 이벤트", "ja": "リニューアル記念割引イベント", "en": "Renewal Discount Event" },
-    "period": { "ko": "1월 슬롯 마감시 까지", "ja": "1月スロット締切まで", "en": "Until January slots close" },
-    "oldPrice": 1400000,
-    "discount": 0,
-    "guides": {
-      "ko": [
-        "가격, 이벤트 - 프리퀄 두상 그림 서비스 이벤트",
-        "협업 할인과 같이 진행 가능"
-      ],
-      "ja": [
-        "価格・イベント - プレクエルバストアップイラストサービスイベント",
-        "コラボ割引との併用が可能"
-      ],
-      "en": [
-        "Price & Event - Prequel bust-up illustration service event",
-        "Can be combined with collaborator discounts"
-      ]
-    },
-    "sideTitle": { "ko": "안내사항", "ja": "ご案内事項", "en": "Important Notes" },
-    "sideStatus": { "ko": "확인 필수", "ja": "要確認", "en": "Must Read" },
-    "sideNotices": {
-      "ko": [
-        "공지를 읽지 않아 생기는 문제는 책임지지 않습니다.",
-        "현금영수증 발행시에도 가격은 동일합니다.",
-        "파츠 분리 난이도에 따라 추가금이 들 수 있습니다."
-      ],
-      "ja": [
-        "注意事項をお読みいただかなかった場合に生じる問題については責任を負いかねます。",
-        "現金領収書発行時も価格は同一です。",
-        "パーツ分けの難易度により追加料金が発生する場合があります。"
-      ],
-      "en": [
-        "We are not responsible for issues caused by not reading the notices.",
-        "Prices remain the same when issuing cash receipts.",
-        "Additional fees may apply depending on part separation complexity."
-      ]
-    }
-  },
-  "notice": {
-    "title": { "ko": "작업 공지사항", "ja": "制作に関する注意事項", "en": "Commission Notice" },
-    "sections": [
-      {
-        "title": { "ko": "작업 안내", "ja": "制作案内", "en": "Work Guidelines" },
-        "type": "default",
-        "items": {
-          "ko": [
-            "1. 방송용 버츄얼 캐릭터 일러스트 작업만 진행합니다. 리깅 작업은 포함되지 않습니다.",
-            "2. 작업물의 저작권은 작가 cooing에게 귀속됩니다.",
-            "3. 기본 사용 범위는 개인 방송 활동에 한정됩니다.",
-            "※ 본 공지를 숙지하지 않아 발생하는 모든 문제에 대해 작가는 책임지지 않습니다."
-          ],
-          "ja": [
-            "1. 配信用バーチャルキャラクターのイラスト制作のみ行います。モデリング（リギング）作業は含まれません。",
-            "2. 制作物の著作権は作家cooingに帰属します。",
-            "3. 基本的な使用範囲は個人の配信活動に限定されます。",
-            "※ 本注意事項をご確認いただかなかったことにより生じるいかなる問題についても責任を負いかねます。"
-          ],
-          "en": [
-            "1. Only Live2D character illustration is provided. Rigging is not included.",
-            "2. Copyright of all artworks belongs to the artist, cooing.",
-            "3. Basic usage is limited to personal streaming activities.",
-            "※ The artist is not responsible for any issues resulting from failure to read these notices."
-          ]
-        }
-      },
-      {
-        "title": { "ko": "사용 범위 안내", "ja": "使用範囲案内", "en": "Usage Scope" },
-        "type": "default",
-        "items": {
-          "ko": [
-            "1. 저작권 구매 시 굿즈 제작 라이센스 / 오리지널 3D 제작 라이센스가 양도됩니다.",
-            "2. 저작권 구매시 타 작가에게 신 의상, 추가 파츠 등의 의뢰는 가능하지만 디자인 및 Live2D 일러스트 저작권은 cooing에게 있습니다.",
-            "3. ip소유 저작권까지 구매를 원하실 경우 별도 문의 부탁드립니다."
-          ],
-          "ja": [
-            "1. 著作権購入時、グッズ制作ライセンス／オリジナル3D制作ライセンスが譲渡されます。",
-            "2. 著作権購入時、他作家様への新衣装・追加パーツ等のご依頼は可能ですが、デザインおよびLive2Dイラストの著作権はcooingに帰属します。",
-            "3. IP所有著作権までの購入をご希望の場合は別途お問い合わせください。"
-          ],
-          "en": [
-            "1. Purchasing commercial rights grants merchandise and original 3D model production licenses.",
-            "2. With commercial rights, you may commission other artists for new outfits/parts, but original design & Live2D illustration copyright remains with cooing.",
-            "3. Please inquire separately if you wish to purchase full IP ownership."
-          ]
-        }
-      },
-      {
-        "title": { "ko": "저작권 안내", "ja": "著作権案内", "en": "Copyright Info" },
-        "type": "license",
-        "paragraphs": {
-          "ko": [
-            "모든 작업물은 포트폴리오에 활용될 수 있습니다.",
-            "저작권의 이용권을 구매하실 수 있으며, 구매 시 타작가 의뢰와 라이센스 활용이 가능합니다."
-          ],
-          "ja": [
-            "すべての制作物はポートフォリオに使用される場合があります。",
-            "著作権の利用権をご購入いただくことで、他作家への依頼およびライセンス活用が可能になります。"
-          ],
-          "en": [
-            "All artworks may be used in the artist's portfolio.",
-            "You may purchase commercial usage rights to commission other artists and utilize licenses."
-          ]
-        },
-        "table": {
-          "header1Left": { "ko": "디자인 O", "ja": "デザイン有", "en": "With Design" },
-          "header1Right": { "ko": "디자인 X", "ja": "デザイン無", "en": "No Design" },
-          "header2Left": { "ko": "기업", "ja": "企業", "en": "Corporate" },
-          "header2LeftSub": { "ko": "개인", "ja": "個人", "en": "Individual" },
-          "header2Right": { "ko": "기업", "ja": "企業", "en": "Corporate" },
-          "header2RightSub": { "ko": "개인", "ja": "個人", "en": "Individual" },
-          "priceLeftKey": "corp_with_design",
-          "priceLeftSubKey": "indiv_with_design",
-          "priceRightKey": "corp_no_design",
-          "priceRightSubKey": "indiv_no_design",
-          "descLeft": {
-            "ko": "개인소장+커뮤니티+스트리밍\n+유튜브+굿즈+2차수정\n+타작가 의뢰(O)",
-            "ja": "個人観賞+SNS+配信\n+YouTube+グッズ+二次加工\n+他作家依頼(可)",
-            "en": "Personal+SNS+Streaming\n+YouTube+Merch+Edits\n+Other Artists(OK)"
-          },
-          "descRight": {
-            "ko": "개인소장+커뮤니티+스트리밍\n+유튜브+굿즈+2차수정\n+타작가 의뢰(O)",
-            "ja": "個人観賞+SNS+配信\n+YouTube+グッズ+二次加工\n+他作家依頼(可)",
-            "en": "Personal+SNS+Streaming\n+YouTube+Merch+Edits\n+Other Artists(OK)"
-          }
-        },
-        "notes": {
-          "ko": [
-            "※ 타작가 의뢰 및 활용 범위는 계약 내용에 따라 달라질 수 있으므로 사전 문의 부탁드립니다.",
-            "※ 별도 IP 권리 양도 및 확장 사용 범위는 추가 협의가 필요합니다."
-          ],
-          "ja": [
-            "※ 他作家への依頼および活用範囲は契約内容により異なる場合がありますので、事前にお問い合わせください。",
-            "※ 別途IP権利譲渡および拡張使用範囲については追加協議が必要です。"
-          ],
-          "en": [
-            "※ Scope for commissioning other artists may vary by contract; please inquire in advance.",
-            "※ Separate IP transfer and extended usage require additional consultation."
-          ]
-        }
-      },
-      {
-        "title": { "ko": "작업 범위", "ja": "作業範囲", "en": "Scope of Work" },
-        "type": "default",
-        "items": {
-          "ko": [
-            "1. 기본 제작 사이즈 및 해상도는 세로 7000px / 300dpi입니다.",
-            "2. 기본 표정 3종이 포함됩니다.",
-            "3. 추가 표정 및 추가 파츠는 별도의 비용이 발생합니다.",
-            "4. 복잡한 의상, 장식, 소품 등은 작업 난이도에 따라 추가 비용이 발생할 수 있습니다."
-          ],
-          "ja": [
-            "1. 基本制作サイズおよび解像度は縦7000px / 300dpiです。",
-            "2. 基本表情3種が含まれます。",
-            "3. 追加表情および追加パーツは別途料金が発生します。",
-            "4. 複雑な衣装、装飾、小物などは作業難易度に応じて追加料金が発生する場合があります。"
-          ],
-          "en": [
-            "1. Default canvas resolution is 7000px height / 300dpi.",
-            "2. Includes 3 basic facial expressions.",
-            "3. Extra expressions and parts incur additional fees.",
-            "4. Complex outfits, ornaments, or props may incur extra fees depending on complexity."
-          ]
-        }
-      },
-      {
-        "title": { "ko": "파일 전달", "ja": "ファイル納品", "en": "File Delivery" },
-        "type": "default",
-        "items": {
-          "ko": [
-            "1. 모든 작업물은 PSD 파일로 전달됩니다.",
-            "2. PSD 파일은 담당 리거에게만 직접 공유합니다. 저작권 구매 시 요청할 경우 자유롭게 전달 가능합니다.",
-            "3. 사전 예고 없이 완성본을 제외한 러프, 선화, 작업 과정물의 공개를 금합니다."
-          ],
-          "ja": [
-            "1. すべての制作物はPSDファイルで納品されます。",
-            "2. PSDファイルは担当モデラー様へのみ直接共有いたします。著作権購入時にご希望の場合は自由にお渡し可能です。",
-            "3. 事前許可なく完成品以外のラフ、線画、制作過程物の公開を禁じます。"
-          ],
-          "en": [
-            "1. All artworks are delivered as layered PSD files.",
-            "2. PSD files are shared directly with your assigned rigger only (or directly with you if commercial rights are purchased).",
-            "3. Publicly sharing rough sketches, lineart, or WIPs without prior permission is prohibited."
-          ]
-        }
-      },
-      {
-        "title": { "ko": "작업 기간 및 수정", "ja": "制作期間および修正", "en": "Turnaround & Revisions" },
-        "type": "default",
-        "items": {
-          "ko": [
-            "1. 작업 기간은 최대 30일이며 작업 시작 시점을 기준으로 합니다.",
-            "2. 수정은 최대 2회까지 가능합니다.",
-            "3. 추가 수정은 별도의 비용이 발생하며 수정 범위에 따라 금액이 달라질 수 있습니다.",
-            "4. 전달된 파일에 오류가 있거나 리거의 요청으로 필요한 수정은 해당 부분에 한해 무료로 진행됩니다."
-          ],
-          "ja": [
-            "1. 制作期間は最大30日で、作業開始時点を基準とします。",
-            "2. 修正は最大2回まで可能です。",
-            "3. 追加修正は別途料金が発生し、修正範囲により金額が異なります。",
-            "4. 納品ファイルの不備やモデラー様からの要請による修正は該当箇所に限り無料で対応いたします。"
-          ],
-          "en": [
-            "1. Maximum turnaround time is 30 days from the start of work.",
-            "2. Up to 2 revisions are included.",
-            "3. Additional revisions incur extra charges depending on scope.",
-            "4. Corrections for file errors or rigger-requested adjustments are free of charge."
-          ]
-        }
-      },
-      {
-        "title": { "ko": "결제 및 환불 안내", "ja": "お支払いおよび返金", "en": "Payment & Refunds" },
-        "type": "default",
-        "items": {
-          "ko": [
-            "1. 작업은 입금 확인 후 진행됩니다.",
-            "2. 작업 예약은 총 금액 전액 결제 후 확정됩니다.",
-            "3. 예약 파기 시 총 금액의 10% 위약금이 발생합니다."
-          ],
-          "ja": [
-            "1. 作業はご入金確認後に進行いたします。",
-            "2. 作業予約は総額全額のお支払い後に確定いたします。",
-            "3. 予約キャンセル時は総額の10%のキャンセル料が発生いたします。"
-          ],
-          "en": [
-            "1. Work begins after payment confirmation.",
-            "2. Slot reservation is confirmed upon full payment.",
-            "3. A 10% cancellation fee applies if the reservation is canceled."
-          ]
-        }
-      },
-      {
-        "title": { "ko": "크레딧 표기", "ja": "クレジット表記", "en": "Credits" },
-        "type": "default",
-        "items": {
-          "ko": [
-            "1. 방송, SNS 및 각종 플랫폼에서 캐릭터를 사용할 경우 작가 크레딧(cooing) 표기는 필수입니다.",
-            "2. 크레딧 표기를 임의로 삭제하거나 누락하는 것을 금합니다.",
-            "3. 단, 저작권 구매 시에는 예외로 합니다."
-          ],
-          "ja": [
-            "1. 配信、SNSおよび各種プラットフォームでキャラクターを使用する場合、作家クレジット（cooing）の表記が必須です。",
-            "2. クレジット表記を任意で削除または省略することを禁じます。",
-            "3. ただし、著作権購入時は例外とします。"
-          ],
-          "en": [
-            "1. Crediting the artist (cooing) is mandatory when using the character on streams, SNS, or any platform.",
-            "2. Arbitrarily removing or omitting credits is prohibited.",
-            "3. Exceptions apply only when commercial copyright has been purchased."
-          ]
-        }
-      },
-      {
-        "title": { "ko": "기타 사항", "ja": "その他注意事項", "en": "Other Terms" },
-        "type": "default",
-        "items": {
-          "ko": [
-            "1. 작업과정은 sns에 공개될 수 있습니다! 데뷔일까지 비공개를 원하시는 경우 추가금 ({priv_1month}) 옵션을 넣어주세요.",
-            "2. 일정 기간 이상 연락이 두절될 경우 작업이 자동 취소될 수 있습니다.",
-            "3. 모든 작업물의 AI 학습 및 데이터셋 활용을 금합니다.",
-            "4. 모든 작업물의 무단 수정, 트레이싱, 재가공을 금합니다. (저작권 구매 시 예외)",
-            "5. 기타 문의 사항은 별도로 연락 부탁드립니다."
-          ],
-          "ja": [
-            "1. 制作過程はSNSに公開される場合があります！デビュー日まで非公開をご希望の場合は追加オプション（{priv_1month}）をご選択ください。",
-            "2. 一定期間以上ご連絡が途絶えた場合、作業が自動キャンセルされることがあります。",
-            "3. すべての制作物のAI学習およびデータセットへの利用を禁じます。",
-            "4. すべての制作物の無断修正、トレス、再加工を禁じます。（著作権購入時は例外）",
-            "5. その他ご不明な点は別途お問い合わせください。"
-          ],
-          "en": [
-            "1. WIPs may be posted on SNS! If you want privacy until your debut date, please add the privacy option ({priv_1month}).",
-            "2. Work may be automatically canceled if contact is lost for an extended period.",
-            "3. AI training and dataset usage of any artwork is strictly prohibited.",
-            "4. Unauthorized editing, tracing, or reprocessing is prohibited (except with commercial rights).",
-            "5. Please contact separately for any other inquiries."
-          ]
-        }
-      }
-    ]
-  },
-  "process": {
-    "title": { "ko": "작업 과정", "ja": "制作の流れ", "en": "Work Process" },
-    "orderTitle": { "ko": "작업순서", "ja": "制作手順", "en": "Workflow" },
-    "steps": {
-      "ko": ["문의", "주문 및 입금", "시안 전달", "컨펌", "파츠분리 및 중간과정", "완성 및 최종컨펌"],
-      "ja": ["お問い合わせ", "ご注文・ご入金", "ラフ案提出", "確認・リテイク", "パーツ分け・中間確認", "完成・最終納品"],
-      "en": ["Inquiry", "Order & Payment", "Draft Delivery", "Confirmation", "Part Separation & WIP", "Final Delivery"]
-    },
-    "processTitle": { "ko": "작업과정", "ja": "制作プロセス", "en": "Process Details" },
-    "summary": {
-      "ko": "시안전달 → 파츠분리 및 중간과정 → 완성본 전달",
-      "ja": "ラフ提出 → パーツ分け・中間確認 → 完成品納品",
-      "en": "Draft → Part Separation & WIP → Final Delivery"
-    },
-    "details": {
-      "ko": [
-        "시안 단계에서 최대한 조율해드립니다.",
-        "파츠가 많은 경우 작업기간이 늘어날 수 있으며 사전 공지드립니다.",
-        "컨펌 단계 외 수정 요청 시 추가금이 있습니다.",
-        "리깅 과정에서 파츠 관련 수정 요청은 무료로 진행해드립니다."
-      ],
-      "ja": [
-        "ラフ段階で可能な限りご要望を調整いたします。",
-        "パーツ数が多い場合、制作期間が延びることがあり事前にご案内いたします。",
-        "確認段階以外での修正依頼には追加料金が発生します。",
-        "モデリング工程でのパーツ関連の修正依頼は無料で対応いたします。"
-      ],
-      "en": [
-        "We will adjust details as much as possible during the draft stage.",
-        "If there are many parts, turnaround time may increase (notified in advance).",
-        "Revisions requested outside confirmation stages incur extra fees.",
-        "Part-related adjustments requested during the rigging stage are free."
-      ]
-    }
-  },
-  "collabs": [
-    {
-      "id": "nekonova",
-      "name": { "ko": "네코노바", "ja": "ネコノバ", "en": "Nekonova" },
-      "img": "images/artist/artist1.png",
-      "discount": -100000,
-      "applyTitle": { "ko": "네코노바 작가님 - 일러스트 할인", "ja": "ネコノバ様 - イラスト割引", "en": "Nekonova - Illustration Discount" },
-      "outputLabel": "네코노바 작가님 - 일러스트 할인",
-      "desc": {
-        "ko": "상호 {discount_abs} 할인",
-        "ja": "相互{discount_abs}割引",
-        "en": "Mutual {discount_abs} discount"
-      },
-      "link": "https://artmug.kr/index.php?channel=view&uid=51824"
-    },
-    {
-      "id": "bohyun",
-      "name": { "ko": "보현", "ja": "ボヒョン", "en": "Bohyun" },
-      "img": "images/artist/artist2.png",
-      "discount": -50000,
-      "applyTitle": { "ko": "보현 작가님 - 일러스트 할인", "ja": "ボヒョン様 - イラスト割引", "en": "Bohyun - Illustration Discount" },
-      "outputLabel": "보현 작가님 - 일러스트 할인",
-      "desc": {
-        "ko": "일러스트 {discount_abs} 할인\n리깅 5만원 할인",
-        "ja": "イラスト{discount_abs}割引\nモデリング5万ウォン割引",
-        "en": "Illustration {discount_abs} off\nRigging ₩50,000 off"
-      },
-      "link": "https://artmug.kr/m/index.php?channel=view&uid=53364"
-    },
-    {
-      "id": "eryn",
-      "name": { "ko": "Eryn", "ja": "Eryn", "en": "Eryn" },
-      "img": "images/artist/artist3.png",
-      "discount": -100000,
-      "applyTitle": { "ko": "Eryn 작가님 - 일러스트 할인 및 추가표정 2", "ja": "Eryn様 - イラスト割引＋追加表情2", "en": "Eryn - Discount + 2 Extra Expressions" },
-      "outputLabel": "Eryn 작가님 - 일러스트 할인 및 추가표정 2(표정 총 5개)",
-      "desc": {
-        "ko": "리깅 10만원 할인 + 추가표정2\n일러 {discount_abs} 할인 + 추가표정 2 (표정 총 5개)",
-        "ja": "モデリング5万ウォン割引 + 追加表情2\nイラスト{discount_abs}割引 + 追加表情2（表情計5種）",
-        "en": "Rigging ₩100,000 off + 2 extra expressions\nIllustration {discount_abs} off + 2 extra expressions (5 total)"
-      },
-      "link": "https://artmug.kr/index.php?channel=view&uid=51881&no_vcnt=1"
-    },
-    {
-      "id": "kua",
-      "name": { "ko": "KuA", "ja": "KuA", "en": "KuA" },
-      "img": "images/artist/artist4.png",
-      "discount": -80000,
-      "applyTitle": { "ko": "KuA 작가님 - 일러스트 할인 및 추가표정 2", "ja": "KuA様 - イラスト割引＋追加表情2", "en": "KuA - Discount + 2 Extra Expressions" },
-      "outputLabel": "KuA 작가님 - 일러스트 할인 및 추가표정 2(표정 총 5개)",
-      "desc": {
-        "ko": "리깅 8만원 할인 + 추가표정3\n일러 {discount_abs} 할인 + 추가표정 2 (표정 총 5개)",
-        "ja": "モデリング8万ウォン割引 + 追加表情3\nイラスト{discount_abs}割引 + 追加表情2（表情計5種）",
-        "en": "Rigging ₩80,000 off + 3 extra expressions\nIllustration {discount_abs} off + 2 extra expressions (5 total)"
-      },
-      "link": "https://artmug.kr/index.php?channel=view&uid=56885&no_vcnt=1"
-    },
-    {
-      "id": "ruga",
-      "name": { "ko": "루가", "ja": "ルガ", "en": "Ruga" },
-      "img": "images/artist/artist5.png",
-      "discount": -100000,
-      "applyTitle": { "ko": "루가 작가님 - 일러스트 할인", "ja": "ルガ様 - イラスト割引", "en": "Ruga - Illustration Discount" },
-      "outputLabel": "루가 작가님 - 일러스트 할인",
-      "desc": {
-        "ko": "일러 {discount_abs} 할인\n리깅 10만원 할인",
-        "ja": "イラスト{discount_abs}割引\nモデリング10万ウォン割引",
-        "en": "Illustration {discount_abs} off\nRigging ₩100,000 off"
-      },
-      "link": "https://artmug.kr/m/index.php?channel=view&uid=30505"
-    },
-    {
-      "id": "asrae",
-      "name": { "ko": "아스래", "ja": "アスレ", "en": "Asrae" },
-      "img": "images/artist/artist6.png",
-      "discount": -100000,
-      "applyTitle": { "ko": "아스래 작가님 - 일러스트 할인", "ja": "アスレ様 - イラスト割引", "en": "Asrae - Illustration Discount" },
-      "outputLabel": "아스래 작가님 - 일러스트 할인",
-      "desc": {
-        "ko": "리깅 무상지원 표정 3개 + 5~10만원 할인\n일러 {discount_abs} 할인\n월페이퍼, sd 선착순 2명 30% 할인",
-        "ja": "モデリング無料表情3種 + 5〜10万ウォン割引\nイラスト{discount_abs}割引\n壁紙・SD先着2名様30%割引",
-        "en": "Rigging: 3 free expressions + ₩50k~100k off\nIllustration: {discount_abs} off\nWallpaper/SD 30% off (first 2)"
-      },
-      "link": "https://artmug.kr/index.php?channel=view&uid=30900"
-    },
-    {
-      "id": "doyo",
-      "name": { "ko": "도요", "ja": "ドヨ", "en": "Doyo" },
-      "img": "images/artist/artist7.png",
-      "discount": -50000,
-      "applyTitle": { "ko": "도요 작가님 - 일러스트 할인", "ja": "ドヨ様 - イラスト割引", "en": "Doyo - Illustration Discount" },
-      "outputLabel": "도요 작가님 - 일러스트 할인",
-      "desc": {
-        "ko": "일러 {discount_abs} + 리깅 5만원 할인",
-        "ja": "イラスト{discount_abs} + モデリング5万ウォン割引",
-        "en": "Illustration {discount_abs} + Rigging ₩50,000 off"
-      },
-      "link": "https://artmug.kr/m/index.php?channel=view&uid=55251"
-    },
-    {
-      "id": "seondaeng",
-      "name": { "ko": "선댕", "ja": "ソンデン", "en": "Seondaeng" },
-      "img": "images/artist/artist8.png",
-      "discount": -50000,
-      "applyTitle": { "ko": "선댕 작가님 - 상호 할인", "ja": "ソンデン様 - 相互割引", "en": "Seondaeng - Mutual Discount" },
-      "outputLabel": "선댕 작가님 - 상호 할인",
-      "desc": {
-        "ko": "상호 {discount_abs} 할인",
-        "ja": "相互{discount_abs}割引",
-        "en": "Mutual {discount_abs} discount"
-      },
-      "link": "https://artmug.kr/m/index.php?channel=view&uid=56354"
-    },
-    {
-      "id": "kite",
-      "name": { "ko": "카이트", "ja": "カイト", "en": "Kite" },
-      "img": "images/artist/artist9.png",
-      "discount": -50000,
-      "applyTitle": { "ko": "카이트 작가님 - 상호 할인", "ja": "カイト様 - 相互割引", "en": "Kite - Mutual Discount" },
-      "outputLabel": "카이트 작가님 - 상호 할인",
-      "desc": {
-        "ko": "상호 {discount_abs} 할인",
-        "ja": "相互{discount_abs}割引",
-        "en": "Mutual {discount_abs} discount"
-      },
-      "link": "https://artmug.kr/m/index.php?channel=view&uid=55643"
-    },
-    {
-      "id": "Peeenie",
-      "name": { "ko": "피니", "ja": "フィニ", "en": "Peeenie" },
-      "img": "images/artist/artist10.png",
-      "discount": -100000,
-      "applyTitle": { "ko": "피니 작가님 - 일러스트 할인", "ja": "フィニ - イラスト割引", "en": "Peeenie - Illustration Discount" },
-      "outputLabel": "피니 작가님 - 일러스트 할인",
-      "desc": {
-        "ko": "일러 {discount_abs} 할인\n리깅 5만원 할인",
-        "ja": "イラスト{discount_abs}割引\nモデリング5万ウォン割引",
-        "en": "Illustration {discount_abs} off\nRigging ₩50,000 off"
-      },
-      "link": "https://artmug.kr/index.php?channel=view&uid=42192"
-    },
-    {
-      "id": "Andy",
-      "name": { "ko": "앤디", "ja": "アンディ", "en": "Andy" },
-      "img": "images/artist/artist11.png",
-      "discount": -100000,
-      "applyTitle": { "ko": "앤디 작가님 - 상호 할인", "ja": "アンディ - 相互割引", "en": "Andy - Mutual Discount" },
-      "outputLabel": "앤디 작가님 - 상호 할인",
-      "desc": {
-        "ko": "상호 {discount_abs} 할인\n협업 리깅 우선 작업",
-        "ja": "相互{discount_abs}割引\n協業リギング優先作業",
-        "en": "Mutual {discount_abs} discount\nCollaborative rigging priority work"
-      },
-      "link": "https://artmug.kr/index.php?channel=view&uid=51376"
-    }
-  ],
-  "menu": {
-    "title": { "ko": "추가 옵션", "ja": "追加オプション", "en": "Add-ons" },
-    "subtitle": {
-      "ko": "카테고리별로 정리한 추가 옵션입니다. 기본 일러스트에 필요한 항목을 더해 주세요.",
-      "ja": "カテゴリー別にまとめた追加オプションです。基本イラストに必要な項目を追加してください。",
-      "en": "Categorized add-on options. Add any needed options to your base illustration."
-    }
-  },
-  "apply": {
-    "title": { "ko": "신청 문의", "ja": "ご依頼・お問い合わせ", "en": "Order & Inquiry" },
-    "subtitle": {
-      "ko": "항목을 선택/작성한 뒤 '문의 내용 복사'를 눌러 그대로 붙여넣어 주세요.",
-      "ja": "項目を選択・入力後、「お問い合わせ内容をコピー」を押してそのまま貼り付けてください。",
-      "en": "Select/fill out the options below and click 'Copy Inquiry' to paste into your message."
-    },
-    "fields": {
-      "businessType": {
-        "options": [
-          { "title": { "ko": "기업세", "ja": "企業勢", "en": "Corporate" }, "outputLabel": "기업세" },
-          { "title": { "ko": "개인세", "ja": "個人勢", "en": "Individual" }, "outputLabel": "개인세" }
-        ]
-      },
-      "collabArtist": {
-        "defaultValue": "없음(+0원)",
-        "noneOption": {
-          "title": { "ko": "없음", "ja": "なし", "en": "None" },
-          "price": 0,
-          "outputLabel": "없음"
-        }
-      },
-      "copyrightBuy": {
-        "defaultValue": "미선택",
-        "options": [
-          {
-            "key": "corp_no_design",
-            "title": { "ko": "기업세 상업권 구매 (디자인 X)", "ja": "企業勢 商用利用権購入（デザイン無）", "en": "Corporate Commercial Rights (No Design)" },
-            "price": 1000000,
-            "outputLabel": "기업세 상업권 구매 (디자인 X)"
-          },
-          {
-            "key": "indiv_no_design",
-            "title": { "ko": "개인세 상업권 구매 (디자인 X)", "ja": "個人勢 商用利用権購入（デザイン無）", "en": "Individual Commercial Rights (No Design)" },
-            "price": 500000,
-            "outputLabel": "개인세 상업권 구매 (디자인 X)"
-          },
-          {
-            "key": "corp_with_design",
-            "title": { "ko": "기업세 상업권 구매 (디자인 필요)", "ja": "企業勢 商用利用権購入（デザイン有）", "en": "Corporate Commercial Rights (With Design)" },
-            "price": 1500000,
-            "outputLabel": "기업세 상업권 구매 (디자인 필요)"
-          },
-          {
-            "key": "indiv_with_design",
-            "title": { "ko": "개인세 상업권 구매 (디자인 필요)", "ja": "個人勢 商用利用権購入（デザイン有）", "en": "Individual Commercial Rights (With Design)" },
-            "price": 600000,
-            "outputLabel": "개인세 상업권 구매 (디자인 필요)"
-          },
-          {
-            "key": "none",
-            "title": { "ko": "미구매", "ja": "購入しない", "en": "Not Purchased" },
-            "price": 0,
-            "outputLabel": "미구매"
-          }
-        ]
-      },
-      "privateUse": {
-        "defaultValue": "미선택",
-        "options": [
-          {
-            "key": "priv_permanent",
-            "title": { "ko": "포트폴리오 영구 비공개", "ja": "ポートフォリオ永久非公開", "en": "Permanent Portfolio Privacy" },
-            "price": 1000000,
-            "outputLabel": "포트폴리오 영구 비공개"
-          },
-          {
-            "key": "priv_1month",
-            "title": { "ko": "완성일로부터 1달 이상 비공개", "ja": "完成日から1ヶ月以上非公開", "en": "Private for 1+ Month After Completion" },
-            "price": 20000,
-            "outputLabel": "한달 이상 비공개"
-          },
-          {
-            "key": "priv_public",
-            "title": { "ko": "공개 가능", "ja": "公開可能", "en": "Public Allowed" },
-            "price": 0,
-            "outputLabel": "공개 가능"
-          }
-        ]
-      }
-    },
-    "baseOptions": [
-      {
-        "title": { "ko": "이벤트 전신 아바타 일러스트", "ja": "全身アバターイラスト", "en": "Full Body Avatar Illustration" },
-        "description": { "ko": "표정 3개, 시안 2개, 파츠분리", "ja": "表情3種、ラフ2案、パーツ分け", "en": "3 expressions, 2 drafts, part separation" },
-        "price": 1300000,
-        "outputLabel": "전신 아바타 일러스트 (표정 3개 포함)"
-      },
-      {
-        "title": { "ko": "전신 상체파츠분리 아바타 일러스트", "ja": "全身（上半身パーツ分け）アバターイラスト", "en": "Full Body (Upper-Body Parts Only)" },
-        "description": { "ko": "표정 3개, 시안 2개, 하체제외 파츠분리", "ja": "表情3種、ラフ2案、下半身除くパーツ分け", "en": "3 expressions, 2 drafts, upper body separation" },
-        "price": 800000,
-        "outputLabel": "전신 상체파츠분리 아바타 일러스트 (표정 3개 포함)"
-      },
-      {
-        "title": { "ko": "반신 아바타 일러스트", "ja": "半身アバターイラスト", "en": "Half Body Avatar Illustration" },
-        "description": { "ko": "표정 3개, 시안 2개, 파츠분리", "ja": "表情3種、ラフ2案、パーツ分け", "en": "3 expressions, 2 drafts, part separation" },
-        "price": 600000,
-        "outputLabel": "반신 아바타 일러스트 (표정 3개 포함)"
-      }
-    ],
-    "addonOptions": [
-      {
-        "title": { "ko": "온오프 장식 등", "ja": "オンオフ装飾など", "en": "Toggle Ornaments" },
-        "price": 100000,
-        "details": { "ko": ["온오프 토글 장식"], "ja": ["オンオフトグル装飾"], "en": ["On/Off toggle accessories"] },
-        "outputLabel": "온오프 장식 등",
-        "group": { "ko": "의상 · 파츠", "ja": "衣装・パーツ", "en": "Outfit & Parts" }
-      },
-      {
-        "title": { "ko": "엉덩이 밑보다 더 긴 헤어", "ja": "腰下より長いロングヘア", "en": "Extra Long Hair (Below Hips)" },
-        "price": 100000,
-        "details": { "ko": ["장발 헤어 물리 및 길이 보정 포함"], "ja": ["ロングヘア物理・長さ補正込み"], "en": ["Includes long hair physics & length adjustments"] },
-        "outputLabel": "엉덩이 밑까지 오는 긴헤어",
-        "group": { "ko": "헤어", "ja": "ヘア", "en": "Hair" }
-      },
-      {
-        "title": { "ko": "헤어 (복잡한 변형)", "ja": "ヘア（複雑な変形）", "en": "Hair (Complex Variation)" },
-        "price": 50000,
-        "details": { "ko": ["복잡한 실루엣 변형이 포함된 헤어 작업"], "ja": ["複雑なシルエット変形を含むヘア制作"], "en": ["Hair with complex silhouette changes"] },
-        "outputLabel": "헤어 (복잡한 변형)",
-        "group": { "ko": "헤어", "ja": "ヘア", "en": "Hair" }
-      },
-      {
-        "title": { "ko": "신헤어(전체 변형)", "ja": "新ヘア（全体変形）", "en": "New Hair (Full Change)" },
-        "price": 350000,
-        "details": { "ko": ["앞머리와 뒷머리 전체 신규 제작"], "ja": ["前髪と後ろ髪全体の新規制作"], "en": ["Complete new front and back hair"] },
-        "outputLabel": "신헤어(전체 변형)",
-        "group": { "ko": "헤어", "ja": "ヘア", "en": "Hair" }
-      },
-      {
-        "title": { "ko": "신헤어(뒷머리 변형)", "ja": "新ヘア（後ろ髪変形）", "en": "New Hair (Back Hair Only)" },
-        "price": 200000,
-        "details": { "ko": ["뒷머리만 신규 추가되는 헤어 옵션"], "ja": ["後ろ髪のみ新規追加されるヘアオプション"], "en": ["New back hair variation only"] },
-        "outputLabel": "신헤어(뒷머리 변형)",
-        "group": { "ko": "헤어", "ja": "ヘア", "en": "Hair" }
-      },
-      {
-        "title": { "ko": "동물귀, 꼬리, 유사 파츠", "ja": "ケモ耳・しっぽ・類似パーツ", "en": "Animal Ears, Tail & Similar Parts" },
-        "price": 50000,
-        "priceSuffix": "~",
-        "details": { "ko": ["동물귀, 꼬리, 유사 파츠의 물리 추가"], "ja": ["ケモ耳・しっぽ・類似パーツの物理追加"], "en": ["Includes physics separation for ears/tails"] },
-        "outputLabel": "동물귀, 꼬리 등",
-        "group": { "ko": "의상 · 파츠", "ja": "衣装・パーツ", "en": "Outfit & Parts" }
-      },
-      {
-        "title": { "ko": "소품", "ja": "小物", "en": "Props" },
-        "price": 50000,
-        "priceSuffix": "~",
-        "details": { "ko": ["머리위에 얹어진 인형 등"], "ja": ["頭の上に乗せたぬいぐるみなど"], "en": ["Plushies on head, handheld props, etc."] },
-        "outputLabel": "소품",
-        "group": { "ko": "의상 · 파츠", "ja": "衣装・パーツ", "en": "Outfit & Parts" }
-      },
-      {
-        "title": { "ko": "신의상", "ja": "新衣装", "en": "New Outfit" },
-        "price": 350000,
-        "priceSuffix": "~",
-        "details": { "ko": ["기존 모델 기준 신규 의상 파츠 제작"], "ja": ["既存モデル基準の新規衣装パーツ制作"], "en": ["New outfit parts for an existing model"] },
-        "outputLabel": "신의상",
-        "group": { "ko": "의상 · 파츠", "ja": "衣装・パーツ", "en": "Outfit & Parts" }
-      },
-      {
-        "title": { "ko": "손포즈", "ja": "手ポーズ", "en": "Hand Poses" },
-        "price": 80000,
-        "details": { "ko": ["추가 손포즈 및 간단한 동작 조정"], "ja": ["追加手ポーズおよび簡単な動作調整"], "en": ["Additional hand poses and minor adjustments"] },
-        "outputLabel": "손포즈",
-        "group": { "ko": "포즈 · 손", "ja": "ポーズ・手", "en": "Pose & Hands" }
-      },
-      {
-        "title": { "ko": "오브젝트 & 추가팔", "ja": "オブジェクト＆追加腕", "en": "Objects & Extra Arms" },
-        "price": 150000,
-        "priceSuffix": "~",
-        "details": { "ko": ["오브젝트 파츠 또는 추가 팔 제작"], "ja": ["オブジェクトパーツまたは追加腕の制作"], "en": ["Object parts or additional arm poses"] },
-        "outputLabel": "오브젝트 & 추가팔",
-        "group": { "ko": "의상 · 파츠", "ja": "衣装・パーツ", "en": "Outfit & Parts" }
-      },
-      {
-        "title": { "ko": "추가시안", "ja": "追加ラフ案", "en": "Extra Draft" },
-        "price": 50000,
-        "details": { "ko": ["추가 러프/시안 제작 비용"], "ja": ["追加ラフ・デザイン案制作費用"], "en": ["Additional rough concept draft"] },
-        "outputLabel": "추가시안",
-        "group": { "ko": "추가 작업", "ja": "追加作業", "en": "Extra Work" }
-      },
-      {
-        "title": { "ko": "삼면도 단색", "ja": "三面図（単色）", "en": "Flat Color Reference Sheet" },
-        "price": 200000,
-        "details": { "ko": ["단색 기준 삼면도 제작"], "ja": ["単色ベースの三面図制作"], "en": ["3-view character sheet in flat colors"] },
-        "outputLabel": "삼면도 단색",
-        "group": { "ko": "추가 작업", "ja": "追加作業", "en": "Extra Work" }
-      },
-      {
-        "title": { "ko": "비대칭 포즈", "ja": "非対称ポーズ", "en": "Asymmetric Pose" },
-        "price": 150000,
-        "details": { "ko": ["비대칭 포즈 제작"], "ja": ["非対称ポーズ制作"], "en": ["Asymmetric standing pose"] },
-        "outputLabel": "비대칭 포즈",
-        "group": { "ko": "포즈 · 손", "ja": "ポーズ・手", "en": "Pose & Hands" }
-      },
-      {
-        "title": { "ko": "표정추가", "ja": "表情追加", "en": "Extra Expression" },
-        "price": 10000,
-        "details": { "ko": ["표정 1종 추가 기준"], "ja": ["表情1種追加基準"], "en": ["Per 1 additional expression"] },
-        "outputLabel": "표정추가",
-        "group": { "ko": "표정", "ja": "表情", "en": "Expressions" }
-      },
-      {
-        "title": { "ko": "얼굴 전체가 변하는 표정", "ja": "顔全体が変わる表情", "en": "Full-Face Change Expression" },
-        "price": 30000,
-        "details": { "ko": ["얼굴전체가 변하는 표정입니다"], "ja": ["顔全体が大きく変化する表情です"], "en": ["Expression that alters the entire face"] },
-        "outputLabel": "얼굴 전체가 변하는 표정",
-        "group": { "ko": "표정", "ja": "表情", "en": "Expressions" }
-      },
-      {
-        "title": { "ko": "디스코드 실시간 컨펌", "ja": "Discordリアルタイム確認", "en": "Discord Live Review" },
-        "price": 15000,
-        "details": { "ko": ["디스코드 실시간 화면 공유 컨펌"], "ja": ["Discordリアルタイム画面共有での確認"], "en": ["Real-time screen share review on Discord"] },
-        "outputLabel": "디스코드 실시간 컨펌",
-        "group": { "ko": "추가 작업", "ja": "追加作業", "en": "Extra Work" }
-      },
-      {
-        "title": { "ko": "맨몸 풀 채색", "ja": "素体フル彩色", "en": "Full Rendered Base Body" },
-        "price": 300000,
-        "details": { "ko": ["맨몸 풀 채색 추가 옵션"], "ja": ["素体フル彩色追加オプション"], "en": ["Fully rendered base body layer"] },
-        "outputLabel": "맨몸 풀 채색",
-        "group": { "ko": "추가 작업", "ja": "追加作業", "en": "Extra Work" }
-      },
-      {
-        "title": { "ko": "핸드 트래킹", "ja": "ハンドトラッキング", "en": "Hand Tracking" },
-        "price": 400000,
-        "details": { "ko": ["핸드 트래킹이 가능하도록 손파츠를 분리합니다"], "ja": ["ハンドトラッキング対応の手パーツ分け"], "en": ["Detailed finger/hand part separation for hand tracking"] },
-        "outputLabel": "핸드트래킹",
-        "group": { "ko": "포즈 · 손", "ja": "ポーズ・手", "en": "Pose & Hands" }
-      },
-      {
-        "title": { "ko": "SD 전신", "ja": "SD全身", "en": "Chibi (SD) Full Body" },
-        "price": 200000,
-        "details": { "ko": ["ld 캐릭터와는 별개로 제작되는 sd 캐릭터 전신입니다"], "ja": ["等身キャラクターとは別に制作されるSD全身イラストです"], "en": ["Separate full-body chibi illustration"] },
-        "outputLabel": "SD전신",
-        "group": { "ko": "추가 작업", "ja": "追加作業", "en": "Extra Work" }
-      },
-      {
-        "title": { "ko": "리뷰이벤트", "ja": "レビューイベント", "en": "Review Event" },
-        "price": 0,
-        "details": { "ko": ["이벤트 참여 시 적용 가능한 리뷰 이벤트 옵션"], "ja": ["イベント参加時に適用可能なレビュー特典"], "en": ["Review event participation option"] },
-        "outputLabel": "리뷰이벤트",
-        "group": { "ko": "이벤트 · 할인", "ja": "イベント・割引", "en": "Events & Discounts" }
-      },
-      {
-        "title": { "ko": "상업권", "ja": "商用利用権", "en": "Commercial Rights" },
-        "price": 0,
-        "priceText": "₩?",
-        "details": { "ko": ["해당 내용 별도 문의"], "ja": ["該当内容はお問い合わせください"], "en": ["Inquire separately for details"] },
-        "outputLabel": "상업권",
-        "group": { "ko": "기타", "ja": "その他", "en": "Others" }
-      },
-      {
-        "title": { "ko": "복장 파츠 분리", "ja": "衣装パーツ分け", "en": "Outfit Part Separation" },
-        "price": 0,
-        "priceText": "₩?",
-        "details": { "ko": ["원하는 리깅 및 파츠가 있을 경우"], "ja": ["ご希望のモデリング・パーツ分けがある場合"], "en": ["Custom part separation based on rigging needs"] },
-        "outputLabel": "복장 파츠 분리",
-        "group": { "ko": "기타", "ja": "その他", "en": "Others" }
-      }
-    ],
-    "faceOptions": [
-      { "title": { "ko": "정색", "ja": "真顔", "en": "Serious" }, "price": 0, "outputLabel": "정색" },
-      { "title": { "ko": "반짝", "ja": "キラキラ", "en": "Sparkle" }, "price": 0, "outputLabel": "반짝" },
-      { "title": { "ko": "하트", "ja": "ハート目", "en": "Heart Eyes" }, "price": 0, "outputLabel": "하트" },
-      { "title": { "ko": "눈물", "ja": "涙", "en": "Tears" }, "price": 0, "outputLabel": "눈물" },
-      { "title": { "ko": "죽은 눈", "ja": "ジト目", "en": "Deadpan" }, "price": 0, "outputLabel": "죽은 눈" },
-      { "title": { "ko": "홍조", "ja": "照れ", "en": "Blush" }, "price": 0, "outputLabel": "홍조" },
-      { "title": { "ko": "볼빵빵", "ja": "ぷく顔", "en": "Pout" }, "price": 0, "outputLabel": "볼빵빵" },
-      { "title": { "ko": "헤롱", "ja": "ぐるぐる目", "en": "Dizzy" }, "price": 0, "outputLabel": "헤롱" },
-      { "title": { "ko": "표정 의뢰", "ja": "おまかせ・指定", "en": "Custom Request" }, "price": 0, "outputLabel": "표정 의뢰" }
-    ]
-  }
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>cooing — Live2D 일러스트 커미션</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="preconnect" href="https://www.youtube-nocookie.com">
+<link rel="stylesheet" media="print" onload="this.media='all'" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" media="print" onload="this.media='all'" href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=DM+Serif+Display:ital@0;1&display=swap">
+<style>
+/* =========================================================
+   cooing — Live2D 일러스트 커미션 (Snow Ribbon)
+   페이지 데이터는 content.json 파일에서 수정할 수 있습니다.
+   ========================================================= */
+:root {
+  --ivory: #FFFFFF;
+  --cream: #FFE8F0;
+  --cream-2: #FFE8F0;
+  --char: #56535A;
+  --char-2: #6B686E;
+  --red: #FFA5C2;
+  --red-d: #FFA5C2;
+  --blush: #FFE8F0;
+  --blush-l: #FFFFFF;
+  --butter: #FFA5C2;
+  --ink: #56535A;
+  --txt: #56535A;
+  --mute: #56535A;
+  --line: #FFE8F0;
+  --serif: 'DM Serif Display', Georgia, serif;
+  --sc: 'Caveat', cursive;
+  --sans: 'Pretendard Variable', Pretendard, -apple-system, BlinkMacSystemFont, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif;
+  --shadow: 0 24px 46px -30px rgba(86, 83, 90, .35);
+  --ribbon: linear-gradient(90deg, #FFA5C2, #FFE8F0 50%, #FFA5C2);
 }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { -webkit-text-size-adjust: 100%; }
+body { font-family: var(--sans); color: var(--txt); background: var(--ivory); line-height: 1.65; letter-spacing: -.01em; word-break: keep-all; overflow-wrap: break-word; overflow-x: hidden; position: relative; -webkit-font-smoothing: antialiased; }
+img { display: block; max-width: 100%; }
+[hidden] { display: none !important; }
+button, input, select, textarea { font: inherit; color: inherit; letter-spacing: inherit; }
+button { background: none; border: 0; cursor: pointer; }
+a { color: inherit; }
+.wrap { width: min(1120px, 100% - 40px); margin: 0 auto; position: relative; }
+.tartan { background: var(--ribbon); }
+
+/* ---------- 섹션 ---------- */
+.sec { position: relative; padding: 104px 0; background: var(--bg, var(--ivory)); }
+.sec--white { --bg: #fff; }
+.sec--cream { --bg: #FFF4F8; }
+.sec--dark { --bg: #6B686E; color: #FFFFFF; background: #6B686E; }
+.wv::before, .wv::after {
+  content: ''; position: absolute; left: 0; right: 0; height: 56px; top: -55px; pointer-events: none; background: var(--bg, var(--ivory)); z-index: 1;
+  -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1200 56' preserveAspectRatio='none'%3E%3Cpath d='M0 30 C200 4 400 4 600 30 S1000 56 1200 30 V56 H0Z'/%3E%3C/svg%3E") 0 100% / 1200px 56px repeat-x;
+          mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1200 56' preserveAspectRatio='none'%3E%3Cpath d='M0 30 C200 4 400 4 600 30 S1000 56 1200 30 V56 H0Z'/%3E%3C/svg%3E") 0 100% / 1200px 56px repeat-x;
+}
+.wv::after { opacity: .5; top: -66px; height: 66px; -webkit-mask-position: -380px 100%; mask-position: -380px 100%; -webkit-mask-size: 1500px 66px; mask-size: 1500px 66px; }
+.sh { display: flex; justify-content: space-between; align-items: flex-end; gap: 20px 40px; flex-wrap: wrap; margin-bottom: 44px; }
+.sh__ttl { position: relative; display: inline-block; isolation: isolate; font-size: clamp(28px, 3.8vw, 40px); line-height: 1.25; font-weight: 800; letter-spacing: -.035em; color: var(--ink); }
+.sh__en { position: absolute; right: -.75em; bottom: -.48em; z-index: -1; font: 700 1.2em/1 var(--sc); color: var(--butter); transform: rotate(-5deg); white-space: nowrap; pointer-events: none; letter-spacing: 0; }
+.sh__lede { margin-top: 22px; font-size: 15.5px; color: var(--txt); }
+
+/* ---------- 버튼 / 칩 ---------- */
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: 10px; height: 54px; padding: 0 28px; border-radius: 16px; font-weight: 700; font-size: 15.5px; text-decoration: none; transition: transform .2s ease, background .2s ease; white-space: nowrap; }
+.btn:hover { transform: translateY(-2px); }
+.btn--dark { background: var(--char); color: #fff; box-shadow: 0 16px 30px -18px rgba(86, 83, 90, .7); }
+.btn--red { background: var(--red); color: #fff; box-shadow: 0 16px 30px -18px rgba(255, 165, 194, .8); }
+.btn--line { border: 1.5px solid var(--char); color: var(--char); background: transparent; }
+.chips-f { display: flex; gap: 6px; }
+.chips-f button { padding: 9px 18px; border-radius: 999px; border: 1px solid var(--line); background: #fff; font-size: 14px; font-weight: 700; color: var(--mute); transition: all .2s; }
+.chips-f button[aria-pressed="true"] { background: var(--char); border-color: var(--char); color: #fff; }
+
+.badge { position: absolute; top: 12px; left: 12px; z-index: 2; padding: 5px 11px; border-radius: 999px; font-size: 12px; font-weight: 800; background: var(--red); color: #fff; }
+.badge--sold { background: rgba(255,255,255,.94); color: var(--mute); }
+.badge--soon { background: var(--char); }
+[data-zoom], [data-gallery] { cursor: zoom-in; }
+
+.stack { display: grid; }
+.stack > [data-panel] { grid-area: 1 / 1; align-self: stretch; min-width: 0; }
+.stack > [data-panel]:not(.is-on) { visibility: hidden; pointer-events: none; }
+.stack > [data-panel].is-on { animation: fade .35s ease both; }
+@keyframes fade { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+
+/* =========================================================
+   HERO & TOP BAR
+   ========================================================= */
+.hero { position: relative; overflow: hidden; padding-bottom: 70px; background: linear-gradient(180deg, #6B686E 0%, #56535A 45%, #78737A 100%); }
+.hero__clouds { position: absolute; inset: 0; pointer-events: none;
+  background:
+    radial-gradient(closest-side, rgba(255,232,240,.95), rgba(255,232,240,0)) -6% 102% / 560px 200px no-repeat,
+    radial-gradient(closest-side, rgba(255,232,240,.9), rgba(255,232,240,0)) 34% 106% / 680px 220px no-repeat,
+    radial-gradient(closest-side, rgba(255,232,240,.85), rgba(255,232,240,0)) 80% 104% / 580px 210px no-repeat,
+    radial-gradient(closest-side, rgba(255,232,240,.55), rgba(255,232,240,0)) 70% 12% / 420px 130px no-repeat,
+    radial-gradient(closest-side, rgba(255,232,240,.45), rgba(255,232,240,0)) 8% 26% / 320px 100px no-repeat,
+    radial-gradient(closest-side, rgba(255, 232, 240, .45), rgba(255, 232, 240,0)) 92% 30% / 420px 300px no-repeat; }
+.snow { position: absolute; inset: 0; overflow: hidden; pointer-events: none; }
+.snow::before, .snow::after { content: ''; position: absolute; left: 0; right: 0; top: -480px; bottom: 0; will-change: transform; }
+.snow::before { background-image: radial-gradient(circle 1.8px at 24px 30px, #fff 90%, transparent), radial-gradient(circle 1.3px at 130px 80px, rgba(255,255,255,.9) 90%, transparent), radial-gradient(circle 2px at 200px 170px, #fff 90%, transparent), radial-gradient(circle 1.2px at 70px 200px, rgba(255,255,255,.8) 90%, transparent);
+  background-size: 240px 240px; animation: snow 28s linear infinite; opacity: .9; }
+.snow::after { background-image: radial-gradient(circle 2.8px at 60px 90px, rgba(255,255,255,.75) 80%, transparent), radial-gradient(circle 2.2px at 300px 260px, rgba(255,255,255,.65) 80%, transparent); background-size: 480px 480px; animation: snow 44s linear infinite; }
+@keyframes snow { to { transform: translate3d(0, 480px, 0); } }
+.wave-b { position: absolute; left: 0; right: 0; bottom: -1px; height: 70px; background: #fff; z-index: 2;
+  -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1200 70' preserveAspectRatio='none'%3E%3Cpath d='M0 38 C200 6 400 6 600 38 S1000 70 1200 38 V70 H0Z'/%3E%3C/svg%3E") 0 100% / 1200px 70px repeat-x;
+          mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1200 70' preserveAspectRatio='none'%3E%3Cpath d='M0 38 C200 6 400 6 600 38 S1000 70 1200 38 V70 H0Z'/%3E%3C/svg%3E") 0 100% / 1200px 70px repeat-x; }
+.wave-b2 { bottom: 0; height: 86px; background: rgba(255,255,255,.5); -webkit-mask-position: -420px 100%; mask-position: -420px 100%; -webkit-mask-size: 1500px 86px; mask-size: 1500px 86px; }
+
+.top { position: relative; z-index: 4; display: flex; align-items: center; justify-content: space-between; height: 76px; gap: 16px; }
+.top__left { display: flex; align-items: center; gap: 14px; }
+.lang-switch { display: inline-flex; align-items: center; gap: 5px; padding: 6px 12px; border-radius: 999px; background: rgba(255,255,255,.72); border: 1px solid rgba(255,255,255,.95); backdrop-filter: blur(8px); box-shadow: 0 8px 20px -12px rgba(86, 83, 90, .35); font-size: 12.5px; font-weight: 700; color: var(--mute); }
+.lang-switch button { padding: 2px 6px; border-radius: 999px; transition: all .2s; }
+.lang-switch button:hover { color: var(--ink); }
+.lang-switch button[aria-pressed="true"] { background: var(--char); color: #fff; }
+.lang-switch span { opacity: .45; user-select: none; }
+
+.top__logo { font: 30px/1 var(--serif); color: #FFA5C2; text-decoration: none; }
+.top__nav { display: flex; gap: 6px; padding: 6px; border-radius: 999px; background: #FFFFFF; border: 1px solid rgba(255,255,255,.8); backdrop-filter: blur(8px); }
+.top__nav a { padding: 8px 16px; border-radius: 999px; font-size: 14px; font-weight: 600; text-decoration: none; color: var(--txt); transition: background .2s, color .2s; }
+.top__nav a:hover { background: var(--char); color: #fff; }
+
+.hero__in { position: relative; z-index: 3; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr); gap: 40px 56px; align-items: center; padding: 56px 0 72px; }
+.hero__eye { display: inline-block; font: 700 26px/1.2 var(--sc); color: #fff; transform: rotate(-3deg); text-shadow: 0 4px 16px rgba(86, 83, 90, .35); }
+.hero__title { position: relative; display: inline-block; isolation: isolate; margin-top: 6px; font: clamp(72px, 11vw, 132px)/.9 var(--serif); color: #FFA5C2; letter-spacing: -.01em; }
+.hero__title i { position: absolute; right: -.35em; bottom: -.32em; z-index: -1; font: 700 .42em/1 var(--sc); color: #fff; transform: rotate(-6deg); letter-spacing: 0; opacity: .95; white-space: nowrap; }
+.hero__sub { margin-top: 22px; font-size: clamp(18px, 2vw, 21px); font-weight: 700; color: #FFFFFF; letter-spacing: -.03em; }
+.hero__sub span { color: var(--red); }
+
+.hero__pic { position: relative; }
+.hero__frame { position: relative; border-radius: 26px; overflow: hidden; background: #fff; padding: 10px; box-shadow: 0 50px 80px -46px rgba(86, 83, 90, .55); transform: rotate(1.2deg); }
+.hero__frame img { width: 100%; aspect-ratio: 16 / 10; object-fit: cover; object-position: center; border-radius: 18px; }
+
+/* =========================================================
+   INTRO & SLOT
+   ========================================================= */
+.intro { display: grid; grid-template-columns: minmax(0, .95fr) minmax(0, 1.05fr); gap: 24px; align-items: stretch; }
+.card { background: #fff; border: 1px solid var(--line); border-radius: 24px; box-shadow: var(--shadow); }
+.intro__card { padding: 40px 40px 36px; position: relative; overflow: hidden; }
+.intro__card::after { content: ''; position: absolute; right: -60px; bottom: -60px; width: 220px; height: 220px; border-radius: 50%; background: radial-gradient(closest-side, var(--blush-l), transparent); }
+.intro__hello { position: relative; z-index: 1; font-size: clamp(22px, 2.4vw, 27px); line-height: 1.45; font-weight: 800; letter-spacing: -.035em; color: var(--ink); }
+.intro__hello em { font-style: normal; color: var(--red); }
+.intro__body { position: relative; z-index: 1; margin-top: 18px; }
+.intro__body p { font-size: 15px; line-height: 1.85; margin-top: 12px; }
+.slot { padding: 34px 36px 32px; }
+.slot__hd { display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; }
+.slot__hd b { font-size: 16px; font-weight: 700; color: var(--mute); }
+.slot__legend { display: flex; gap: 14px; font-size: 13px; font-weight: 600; color: var(--mute); }
+.slot__legend span { display: inline-flex; align-items: center; gap: 6px; }
+.slot__legend i { width: 12px; height: 12px; border-radius: 4px; background: linear-gradient(135deg, #FFA5C2, var(--red)); }
+.slot__legend span + span i { background: #FFE8F0; }
+.slot__now { position: relative; display: inline-block; isolation: isolate; margin: 16px 0 28px; font-size: clamp(24px, 2.8vw, 32px); font-weight: 800; letter-spacing: -.035em; color: var(--ink); line-height: 1.3; }
+.slot__now em { font-style: normal; color: var(--red); }
+.slot__now i { position: absolute; right: -.9em; bottom: -.45em; z-index: -1; font: 700 1.25em/1 var(--sc); color: var(--butter); transform: rotate(-5deg); white-space: nowrap; letter-spacing: 0; }
+.mg { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 10px; }
+.mt { position: relative; padding: 16px 6px 14px; border-radius: 16px; text-align: center; overflow: hidden; }
+.mt b { display: block; font-size: 22px; font-weight: 800; line-height: 1; letter-spacing: -.03em; }
+.mt b small { font-size: 13px; font-weight: 700; margin-left: 1px; }
+.mt span { display: inline-block; margin-top: 10px; padding: 3px 9px; border-radius: 999px; font-size: 10.5px; font-weight: 800; letter-spacing: .06em; }
+.mt.is-open { background: linear-gradient(165deg, #FFFFFF 10%, #FFE8F0); border: 1px solid #FFE8F0; box-shadow: 0 12px 22px -16px rgba(86, 83, 90, .6); }
+.mt.is-open b { color: var(--ink); }
+.mt.is-open span { background: var(--red); color: #fff; }
+.mt.is-closed { background: #FFFFFF; border: 1px solid #FFE8F0; }
+.mt.is-closed b { color: #FFA5C2; }
+.mt.is-closed span { color: #FFA5C2; padding-left: 0; padding-right: 0; }
+.mt.is-etc { background: #FFE8F0; border: 1px solid #FFA5C2; }
+.mt.is-etc b { color: var(--ink); }
+.mt.is-etc span { background: var(--butter); color: #56535A; }
+.slot__note { margin-top: 26px; padding: 16px 18px; border-radius: 16px; background: var(--cream); font-size: 14px; line-height: 1.75; color: var(--txt); }
+
+/* =========================================================
+   POSTER / SALE / FACE / DESIGN
+   ========================================================= */
+.sg { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 28px 22px; align-items: start; }
+.sg--4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.sc { position: relative; background: #fff; border-radius: 22px; padding: 10px 10px 18px; box-shadow: var(--shadow); border: 1px solid var(--line); transition: transform .3s ease, box-shadow .3s ease; }
+.sc:hover { transform: translateY(-6px); box-shadow: 0 34px 56px -32px rgba(86, 83, 90, .45); }
+.sc.is-hidden { display: none; }
+.sc__img { position: relative; aspect-ratio: 3 / 4; border-radius: 15px; overflow: hidden; background: var(--cream); }
+.sg--4 .sc__img { aspect-ratio: 1; }
+.sc__img img { width: 100%; height: 100%; object-fit: cover; transition: transform .6s cubic-bezier(.2,.7,.2,1); }
+.sc:hover .sc__img img { transform: scale(1.04); }
+
+/* [수정 3] 디자인 샘플 이미지가 잘리지 않도록 원본 비율 유지 */
+#designGrid { align-items: stretch; }
+#designGrid .sc { display: flex; flex-direction: column; }
+#designGrid .sc__img {
+  aspect-ratio: 1 / 2; /* 전신 디자인 비율에 맞춰 통일 (필요 시 9 / 16 등으로 조절 가능) */
+  background: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+#designGrid .sc__img img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain; /* 이미지가 잘리지 않고 박스 안에 온전히 들어감 */
+}
+#designGrid .sc__meta { margin-top: auto; }
+
+.sc__soon { width: 100%; height: 100%; display: grid; place-items: center; text-align: center; background: linear-gradient(160deg, var(--blush-l), var(--cream)); color: var(--red); font: italic 30px/1.1 var(--serif); }
+.sc__soon::before { content: 'Coming soon'; }
+.sc__meta { padding: 14px 8px 0; }
+.sc__no { font: italic 15px/1 var(--serif); color: var(--red); }
+.sc__name { margin-top: 5px; font-weight: 800; font-size: 17px; color: var(--ink); letter-spacing: -.02em; }
+.sc__desc { font-size: 13.5px; color: var(--mute); margin-top: 2px; }
+.sc__price { margin-top: 8px; font-size: 16px; font-weight: 800; color: var(--red); }
+.sale-wrap { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 22px; }
+.subblock + .subblock { margin-top: 56px; }
+.subttl { display: flex; align-items: baseline; gap: 10px; font-size: 20px; font-weight: 800; color: var(--ink); letter-spacing: -.02em; }
+.subttl small { font: italic 16px/1 var(--serif); color: var(--red); }
+.subnote { font-size: 14px; color: var(--mute); margin: 4px 0 20px; }
+.subttl + .sg { margin-top: 20px; }
+
+/* =========================================================
+   VIDEO: 메인 비디오 아래쪽 일렬 정렬
+   ========================================================= */
+.vid { display: grid; grid-template-columns: minmax(0, 1fr); gap: 18px; }
+.vid__frame { position: relative; aspect-ratio: 16 / 9; border-radius: 22px; overflow: hidden; background: #56535A; box-shadow: 0 40px 70px -40px rgba(0,0,0,.8); }
+.vid__frame iframe, .vid__frame > img { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; object-fit: cover; }
+.vid__play { position: absolute; inset: 0; display: grid; place-items: center; background: linear-gradient(180deg, transparent 50%, rgba(0,0,0,.45)); }
+.vid__play span { width: 78px; height: 78px; border-radius: 50%; background: var(--red); display: grid; place-items: center; box-shadow: 0 18px 36px -12px rgba(255, 165, 194, .9); transition: transform .2s ease; }
+.vid__play:hover span { transform: scale(1.07); }
+.vid__play span::before { content: ''; border-left: 20px solid #fff; border-top: 12px solid transparent; border-bottom: 12px solid transparent; margin-left: 6px; }
+.vid__list { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 12px; }
+.vid__th { position: relative; aspect-ratio: 16 / 10; border-radius: 14px; overflow: hidden; background: #FFE8F0; border: 3px solid #fff; box-shadow: 0 10px 20px -14px rgba(86, 83, 90, .6); transition: border-color .2s, opacity .2s, transform .2s; opacity: .65; }
+.vid__th img { width: 100%; height: 100%; object-fit: cover; }
+.vid__th span { position: absolute; left: 10px; font: italic 15px/1 var(--serif); color: #fff; text-shadow: 0 1px 6px rgba(0,0,0,.6); }
+.vid__th:hover { opacity: .92; }
+.vid__th[aria-current="true"] { opacity: 1; border-color: var(--red); transform: translateY(-3px); }
+.vid__th .badge { top: 6px; left: 6px; font-size: 10.5px; padding: 3px 8px; }
+
+/* =========================================================
+   EVENT
+   ========================================================= */
+.ev { display: grid; grid-template-columns: minmax(0, 1.45fr) minmax(0, 1fr); gap: 22px; }
+.ev__card { position: relative; overflow: hidden; padding: 0; }
+.ev__card > .tartan { height: 14px; }
+.ev__body { padding: 28px 32px 30px; }
+.ev__top { display: flex; justify-content: space-between; gap: 10px; align-items: center; margin-bottom: 8px; }
+.ev__top b { font: italic 20px/1 var(--serif); color: var(--red); }
+.ev__top span { padding: 5px 12px; border-radius: 999px; background: var(--blush-l); color: var(--red-d); font-size: 12.5px; font-weight: 700; }
+.ev__row { display: grid; grid-template-columns: 100px 1fr; gap: 14px; padding: 14px 0; border-bottom: 1px dashed var(--line); font-size: 15px; }
+.ev__row:last-child { border-bottom: 0; padding-bottom: 0; }
+.ev__row > b { color: var(--mute); font-weight: 600; }
+.ev__row > span, .ev__row > div { color: var(--ink); }
+.ev__price { display: flex; align-items: flex-end; gap: 14px; flex-wrap: wrap; }
+.ev__price s { color: var(--mute); font-size: 14px; }
+.ev__price em { display: block; font-style: normal; color: var(--red); font-weight: 800; font-size: 14px; }
+.ev__price strong { font-size: 30px; font-weight: 800; letter-spacing: -.03em; color: var(--ink); line-height: 1; }
+.ev__card.is-closed .ev__body { filter: blur(6px); opacity: .45; pointer-events: none; user-select: none; }
+.ev__closed { position: absolute; inset: 14px 0 0; display: grid; place-items: center; }
+.ev__closed > div { text-align: center; padding: 20px 30px; border-radius: 20px; background: var(--char); color: #fff; box-shadow: 0 24px 44px -24px rgba(0,0,0,.7); }
+.ev__closed small { font: italic 18px/1 var(--serif); color: #FFE8F0; }
+.ev__closed p { margin-top: 8px; font-weight: 700; }
+.nb { padding: 30px 30px 26px; }
+.nb__hd { display: flex; align-items: center; justify-content: space-between; gap: 10px; padding-bottom: 14px; border-bottom: 2px solid var(--char); }
+.nb__hd b { font-size: 16px; font-weight: 800; color: var(--ink); }
+.nb__hd b i { font: italic 18px/1 var(--serif); color: var(--red); margin-right: 8px; }
+.nb__hd span { padding: 5px 11px; border-radius: 999px; background: var(--red); color: #fff; font-size: 12px; font-weight: 700; }
+.nb li { list-style: none; display: grid; grid-template-columns: 54px 1fr; gap: 10px; padding: 15px 0; border-bottom: 1px dashed var(--line); font-size: 14.5px; color: var(--ink); }
+.nb li:last-child { border-bottom: 0; padding-bottom: 0; }
+.nb li em { font-style: normal; font-size: 12.5px; font-weight: 700; color: var(--red); line-height: 1.9; }
+
+/* =========================================================
+   NOTICE
+   ========================================================= */
+.nt { display: grid; grid-template-columns: 250px minmax(0, 1fr); gap: 28px; }
+.nt__nav { display: flex; flex-direction: column; gap: 6px; align-self: start; }
+.nt__nav button { display: flex; align-items: center; gap: 12px; text-align: left; padding: 13px 16px; border-radius: 14px; font-size: 15px; font-weight: 600; color: var(--txt); transition: background .2s, color .2s; }
+.nt__nav button i { font: italic 15px/1 var(--serif); color: var(--mute); width: 20px; }
+.nt__nav button:hover { background: rgba(255,255,255,.7); }
+.nt__nav button[aria-selected="true"] { background: var(--char); color: #fff; }
+.nt__nav button[aria-selected="true"] i { color: #FFE8F0; }
+.nt__panel { padding: 40px 44px; }
+.nt__panel h4 { display: flex; align-items: baseline; gap: 12px; font-size: 22px; font-weight: 800; color: var(--ink); letter-spacing: -.03em; margin-bottom: 20px; padding-bottom: 18px; border-bottom: 1px solid var(--line); }
+.nt__panel h4 i { font: italic 22px/1 var(--serif); color: var(--red); }
+.nt__panel p { font-size: 15.5px; line-height: 1.85; margin-top: 12px; color: #56535A; padding-left: 14px; border-left: 2px solid #FFE8F0; }
+.nt__panel p.is-note { border-left: 0; font-size: 13.5px; color: var(--mute); margin-top: 16px; padding: 12px 14px; border-radius: 12px; background: var(--ivory); }
+.cp-wrap { overflow-x: auto; margin-top: 20px; }
+.cp { width: 100%; min-width: 440px; border-collapse: separate; border-spacing: 0; border: 1px solid var(--line); border-radius: 16px; overflow: hidden; font-size: 14px; text-align: center; }
+.cp th, .cp td { padding: 13px 10px; border-bottom: 1px solid var(--line); border-right: 1px solid var(--line); }
+.cp tr > :last-child { border-right: 0; }
+.cp tbody tr:last-child td { border-bottom: 0; }
+.cp thead tr:first-child th { background: var(--char); color: #fff; font-weight: 700; }
+.cp thead tr:nth-child(2) th { background: var(--cream); color: var(--ink); font-weight: 700; }
+.cp td strong { font-weight: 800; color: var(--red); font-size: 15px; }
+.cp-note { margin-top: 14px; font-size: 13.5px; color: var(--mute); }
+
+/* =========================================================
+   PROCESS
+   ========================================================= */
+.ps { position: relative; display: grid; grid-template-columns: repeat(var(--n, 6), minmax(0, 1fr)); gap: 12px; }
+.ps::before { content: ''; position: absolute; left: 6%; right: 6%; top: 31px; border-top: 2px dashed var(--cream-2); }
+.ps li { list-style: none; position: relative; text-align: center; }
+.ps li i { display: grid; place-items: center; width: 64px; height: 64px; margin: 0 auto 14px; border-radius: 50%; font: italic 24px/1 var(--serif); color: var(--red); background: #fff; border: 2px solid var(--char); box-shadow: 0 0 0 7px var(--bg, #fff); }
+.ps li:last-child i { background: var(--red); border-color: var(--red); color: #fff; }
+.ps li b { display: block; font-size: 15px; font-weight: 800; color: var(--ink); letter-spacing: -.02em; line-height: 1.45; }
+.pflow { margin-top: 48px; display: grid; grid-template-columns: minmax(0, .9fr) minmax(0, 1.4fr); gap: 40px; padding: 36px 40px; border-radius: 24px; background: var(--ivory); }
+.pflow h4 { font-size: 21px; font-weight: 800; color: var(--ink); letter-spacing: -.03em; }
+.pflow__sum { margin-top: 14px; display: flex; flex-wrap: wrap; gap: 6px 8px; align-items: center; }
+.pflow__sum span { padding: 7px 13px; border-radius: 999px; background: #fff; border: 1px solid var(--line); font-size: 13.5px; font-weight: 700; color: var(--ink); }
+.pflow__sum i { color: var(--red); font-style: normal; font-weight: 800; }
+.pflow ul { list-style: none; display: grid; gap: 10px; }
+.pflow li { position: relative; padding-left: 26px; font-size: 15px; color: var(--ink); }
+.pflow li::before { content: ''; position: absolute; left: 3px; top: .6em; width: 8px; height: 8px; border-radius: 50%; background: var(--red); box-shadow: 0 0 0 4px var(--blush-l); }
+
+/* =========================================================
+   COLLAB
+   ========================================================= */
+.cg { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 20px; }
+.ct { position: relative; cursor: pointer; background: #fff; border-radius: 22px; padding: 10px; border: 1px solid var(--line); box-shadow: var(--shadow); transition: transform .3s ease; }
+.ct:hover { transform: translateY(-5px); }
+.ct__img { position: relative; aspect-ratio: 1; border-radius: 15px; overflow: hidden; background: var(--cream); }
+.ct__img img { width: 100%; height: 100%; object-fit: cover; }
+.ct__name { display: flex; justify-content: space-between; align-items: center; gap: 8px; padding: 12px 6px 4px; font-weight: 800; font-size: 16px; color: var(--ink); }
+.ct__name::after { content: '+'; width: 26px; height: 26px; border-radius: 50%; background: var(--cream); display: grid; place-items: center; font-weight: 600; font-size: 17px; color: var(--red); transition: transform .25s ease, background .2s, color .2s; flex: none; }
+.ct.is-open .ct__name::after { transform: rotate(45deg); background: var(--red); color: #fff; }
+.ct__info { position: absolute; inset: 0; display: flex; flex-direction: column; justify-content: flex-end; gap: 8px; padding: 18px; color: #fff; background: linear-gradient(180deg, rgba(86, 83, 90, .25), rgba(86, 83, 90, .93) 55%); opacity: 0; transition: opacity .3s ease; pointer-events: none; }
+.ct__info p { font-size: 13px; line-height: 1.6; color: #FFE8F0; }
+.ct__info a { align-self: flex-start; margin-top: 6px; padding: 8px 14px; border-radius: 999px; background: var(--red); color: #fff; font-size: 12.5px; font-weight: 700; text-decoration: none; }
+.ct.is-open .ct__info { opacity: 1; pointer-events: auto; }
+
+/* =========================================================
+   PRICE & ADD-ON COLLAPSE
+   ========================================================= */
+.plans { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
+.plan { position: relative; padding: 32px 30px 30px; border-radius: 24px; background: #fff; border: 1px solid var(--line); box-shadow: var(--shadow); display: flex; flex-direction: column; overflow: hidden; }
+.plan__tag { align-self: flex-start; padding: 5px 12px; border-radius: 999px; font-size: 12px; font-weight: 800; background: var(--cream); color: var(--ink); margin-bottom: 16px; }
+.plan h3 { font-size: 19px; font-weight: 800; color: var(--ink); letter-spacing: -.03em; line-height: 1.4; }
+.plan ul { list-style: none; display: flex; flex-wrap: wrap; gap: 6px; margin-top: 14px; }
+.plan li { padding: 5px 11px; border-radius: 999px; background: var(--ivory); border: 1px solid var(--line); font-size: 12.5px; font-weight: 600; color: var(--txt); }
+.plan__price { margin-top: auto; padding-top: 26px; font-size: 32px; font-weight: 800; letter-spacing: -.03em; color: var(--ink); }
+.plan--hot { background: var(--char); border-color: var(--char); color: #FFE8F0; }
+.plan--hot > .tartan { position: absolute; left: 0; right: 0; top: 0; height: 12px; }
+.plan--hot .plan__tag { background: var(--red); color: #fff; }
+.plan--hot h3, .plan--hot .plan__price { color: #fff; }
+.plan--hot li { background: rgba(255,255,255,.08); border-color: rgba(255,255,255,.14); color: #FFE8F0; }
+
+.addon-hd { display: flex; justify-content: space-between; align-items: center; gap: 16px; flex-wrap: wrap; margin: 56px 0 22px; padding: 20px 26px; border-radius: 20px; background: var(--cream); border: 1px solid var(--line); cursor: pointer; user-select: none; transition: background .2s; }
+.addon-hd:hover { background: #FFE8F0; }
+.addon-hd h3 { font-size: 22px; font-weight: 800; color: var(--ink); letter-spacing: -.03em; }
+.addon-hd h3 small { display: block; font: italic 18px/1.2 var(--serif); color: var(--red); margin-bottom: 2px; }
+.addon-hd__right { display: flex; align-items: center; gap: 16px; flex-wrap: wrap; }
+.addon-hd p { font-size: 14px; color: var(--mute); max-width: 440px; }
+.toggle-pill { display: inline-flex; align-items: center; gap: 6px; padding: 8px 16px; border-radius: 999px; background: #fff; border: 1px solid var(--line); font-size: 13.5px; font-weight: 700; color: var(--ink); box-shadow: 0 6px 14px -10px rgba(86, 83, 90,.4); }
+.toggle-pill i { font-style: normal; display: inline-block; transition: transform .25s ease; }
+[aria-expanded="false"] .toggle-pill i { transform: rotate(-90deg); }
+
+.groups { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; align-items: start; }
+.groups.is-collapsed, .addon-body.is-collapsed { display: none; }
+.grp { padding: 24px 24px 14px; border-radius: 22px; background: #fff; border: 1px solid var(--line); box-shadow: var(--shadow); }
+.grp__hd { display: flex; justify-content: space-between; align-items: center; padding-bottom: 12px; margin-bottom: 4px; border-bottom: 2px solid var(--char); }
+.grp__hd b { font-size: 17px; font-weight: 800; color: var(--ink); }
+.grp__hd span { font: italic 15px/1 var(--serif); color: var(--red); }
+.gi { padding: 12px 0; border-bottom: 1px dashed var(--line); }
+.gi:last-child { border-bottom: 0; }
+.gi__line { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; }
+.gi__line b { font-size: 14.5px; font-weight: 700; color: var(--ink); }
+.gi__line span { font-size: 14.5px; font-weight: 800; color: var(--red); white-space: nowrap; }
+.gi p { font-size: 12.5px; color: var(--mute); margin-top: 2px; }
+.grp--event { background: var(--blush-l); border-color: var(--blush); }
+
+/* =========================================================
+   APPLY
+   ========================================================= */
+.od { display: grid; grid-template-columns: minmax(0, 1fr) 370px; gap: 24px; align-items: start; }
+.od__main { display: grid; gap: 18px; }
+.ob { padding: 32px 34px; }
+.ob__ttl { display: flex; align-items: center; gap: 10px; font-size: 18px; font-weight: 800; color: var(--ink); margin-bottom: 20px; letter-spacing: -.02em; }
+.ob__ttl.is-toggle { cursor: pointer; justify-content: space-between; margin-bottom: 0; user-select: none; }
+.ob__ttl.is-toggle .ob__ttl-l { display: flex; align-items: center; gap: 10px; }
+.ob__ttl i { font: italic 18px/1 var(--serif); color: var(--red); }
+.ob__ttl small { font-size: 12px; font-weight: 700; color: #fff; background: var(--red); padding: 3px 9px; border-radius: 999px; }
+.addon-body { margin-top: 18px; }
+.ob__hint { font-size: 13.5px; color: var(--mute); margin: 0 0 18px; }
+.fg { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+.fd.full { grid-column: 1 / -1; }
+.fd > label, .fd > span { display: block; font-size: 14px; font-weight: 700; color: var(--ink); margin-bottom: 8px; }
+.inp { width: 100%; height: 50px; padding: 0 16px; border-radius: 14px; border: 1px solid var(--line); background: var(--ivory); font-size: 15px; color: var(--ink); transition: border-color .2s, box-shadow .2s, background .2s; }
+.inp::placeholder { color: #FFA5C2; }
+.inp:focus { outline: 0; border-color: var(--char); background: #fff; box-shadow: 0 0 0 4px rgba(255, 165, 194, .12); }
+textarea.inp { height: auto; min-height: 120px; padding: 14px 16px; resize: vertical; line-height: 1.6; }
+select.inp { appearance: none; -webkit-appearance: none; padding-right: 44px; cursor: pointer;
+  background: var(--ivory) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M5 8l5 5 5-5' fill='none' stroke='%2356535A' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") right 16px center / 16px no-repeat; }
+.chips { display: flex; gap: 8px; }
+.chips button { flex: 1; max-width: 160px; height: 50px; border-radius: 14px; border: 1px solid var(--line); background: var(--ivory); font-weight: 700; font-size: 15px; color: var(--txt); transition: all .2s; }
+.chips button[aria-pressed="true"] { background: var(--char); border-color: var(--char); color: #fff; }
+.bases { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+.bc { position: relative; text-align: left; padding: 20px 20px 18px; border-radius: 18px; border: 1.5px solid var(--line); background: var(--ivory); transition: border-color .2s, background .2s; display: flex; flex-direction: column; }
+.bc:hover { border-color: var(--cream-2); }
+.bc[aria-pressed="true"] { border-color: var(--red); background: #fff; box-shadow: 0 0 0 3px rgba(255, 165, 194, .12); }
+.bc::after { content: ''; position: absolute; right: 16px; top: 18px; width: 20px; height: 20px; border-radius: 50%; border: 1.5px solid var(--cream-2); background: #fff; }
+.bc[aria-pressed="true"]::after { border-color: var(--red); background: var(--red) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M5 10.5l3.2 3L15 7' fill='none' stroke='%23fff' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center / 18px no-repeat; }
+.bc b { font-size: 15px; font-weight: 800; color: var(--ink); padding-right: 26px; line-height: 1.45; }
+.bc p { font-size: 12.5px; color: var(--mute); margin-top: 6px; }
+.bc strong { display: block; margin-top: auto; padding-top: 14px; font-size: 19px; font-weight: 800; color: var(--ink); }
+.bc[aria-pressed="true"] strong { color: var(--red); }
+.fchips { display: flex; flex-wrap: wrap; gap: 8px; }
+.fchip { position: relative; cursor: pointer; }
+.fchip input { position: absolute; opacity: 0; pointer-events: none; }
+.fchip span { display: inline-flex; align-items: center; gap: 6px; padding: 10px 16px; border-radius: 999px; border: 1px solid var(--line); background: var(--ivory); font-size: 14px; font-weight: 700; color: var(--txt); transition: all .2s; }
+.fchip input:checked + span { background: var(--red); border-color: var(--red); color: #fff; }
+.fchip input:focus-visible + span { outline: 2px solid var(--char); outline-offset: 2px; }
+.agrp + .agrp { margin-top: 18px; }
+.agrp > p { font-size: 13px; font-weight: 800; color: var(--red); margin-bottom: 6px; }
+.ckg { display: grid; grid-template-columns: 1fr 1fr; gap: 0 26px; }
+.ck { display: flex; align-items: center; gap: 12px; padding: 12px 0; border-bottom: 1px dashed var(--line); cursor: pointer; font-size: 14.5px; }
+.ck input { appearance: none; -webkit-appearance: none; width: 20px; height: 20px; flex: none; border-radius: 6px; border: 1.5px solid var(--cream-2); background: #fff; margin: 0; transition: all .15s; }
+.ck input:checked { background: var(--red) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M5 10.5l3.2 3L15 7' fill='none' stroke='%23fff' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center / 18px no-repeat; border-color: var(--red); }
+.ck input:focus-visible { outline: 2px solid var(--char); outline-offset: 2px; }
+.ck span { flex: 1; color: var(--ink); font-weight: 600; }
+.ck em { font-style: normal; font-size: 13.5px; font-weight: 700; color: var(--mute); white-space: nowrap; }
+.ck:has(input:checked) em { color: var(--red); }
+
+.rc { border-radius: 24px; overflow: hidden; color: #FFA5C2; background: var(--char); box-shadow: 0 40px 70px -40px rgba(86, 83, 90, .8); }
+.rc > .tartan { height: 14px; }
+.rc__hd { padding: 26px 26px 18px; }
+.rc__hd b { display: flex; align-items: baseline; gap: 8px; font-size: 18px; color: #fff; font-weight: 800; }
+.rc__hd b i { font: italic 22px/1 var(--serif); color: #FFE8F0; }
+.rc__hd p { font-size: 13px; color: #FFA5C2; margin-top: 4px; }
+.rc__list { padding: 0 26px; min-height: 100px; border-top: 1px solid rgba(255,255,255,.1); }
+.rc__empty { padding: 32px 0; text-align: center; font-size: 14px; color: #FFA5C2; }
+.rc__row { display: flex; align-items: baseline; gap: 12px; padding: 13px 0; border-bottom: 1px dashed rgba(255,255,255,.12); font-size: 14px; }
+.rc__row span { flex: 1; color: #fff; }
+.rc__row small { display: block; font-size: 11.5px; color: #FFA5C2; }
+.rc__row b { font-weight: 700; color: #fff; white-space: nowrap; }
+.rc__tot { display: flex; justify-content: space-between; align-items: flex-end; padding: 22px 26px; background: rgba(255,255,255,.04); }
+.rc__tot b { font-size: 14px; color: #FFA5C2; font-weight: 600; }
+.rc__tot strong { font-size: 30px; font-weight: 800; color: #fff; letter-spacing: -.03em; line-height: 1; }
+.rc__btns { display: grid; grid-template-columns: 1fr 2fr; gap: 8px; padding: 18px 26px 0; position: relative; }
+.rc__btns button { height: 52px; border-radius: 14px; font-weight: 700; font-size: 15px; }
+.rc__reset { background: rgba(255,255,255,.08); color: #fff; }
+.rc__copy { background: var(--red); color: #fff; }
+.rc__toast { position: absolute; left: 50%; top: -30px; transform: translateX(-50%) translateY(6px); padding: 8px 14px; border-radius: 999px; background: #fff; color: var(--ink); font-size: 13px; font-weight: 700; opacity: 0; transition: all .25s ease; pointer-events: none; white-space: nowrap; }
+.rc__toast.is-on { opacity: 1; transform: translateX(-50%); }
+.rc__txt { padding: 20px 26px 26px; }
+.rc__txt small { display: block; font-size: 12.5px; color: #FFA5C2; margin-bottom: 8px; }
+.rc__txt textarea { width: 100%; height: 180px; resize: none; padding: 14px; border-radius: 14px; border: 1px solid rgba(255,255,255,.1); background: rgba(255,255,255,.04); color: #FFA5C2; font: 13px/1.65 var(--sans); }
+
+/* =========================================================
+   [수정 1, 2, 4] 갤러리 라이트박스 뷰어 (확대 + 좌우화살표 + 하단 1열 목록 & 좌우 이동버튼)
+   ========================================================= */
+.lb { position: fixed; inset: 0; z-index: 120; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 16px; padding: 24px 20px; background: rgba(86, 83, 90, .82); backdrop-filter: blur(8px); opacity: 0; pointer-events: none; transition: opacity .25s ease; }
+.lb.is-open { opacity: 1; pointer-events: auto; }
+.lb__close { position: fixed; top: 18px; right: 22px; z-index: 125; width: 44px; height: 44px; border-radius: 50%; background: rgba(255,255,255,.95); color: var(--ink); font-size: 24px; line-height: 1; display: grid; place-items: center; box-shadow: 0 10px 24px rgba(0,0,0,.35); transition: transform .2s, background .2s, color .2s; }
+.lb__close:hover { background: var(--red); color: #fff; transform: scale(1.06); }
+
+.lb__stage { position: relative; display: flex; align-items: center; justify-content: center; max-width: min(92vw, 940px); max-height: calc(100vh - 180px); }
+.lb__card { position: relative; background: #fff; padding: 10px; border-radius: 22px; box-shadow: 0 32px 70px -20px rgba(0,0,0,.65); display: flex; flex-direction: column; align-items: center; }
+.lb__img { display: block; max-width: min(86vw, 880px); max-height: calc(100vh - 235px); width: auto; height: auto; object-fit: contain; border-radius: 14px; }
+.lb__cap { margin-top: 8px; font-size: 14px; font-weight: 700; color: var(--ink); text-align: center; }
+
+.lb__nav { position: absolute; top: 50%; transform: translateY(-50%); z-index: 3; width: 44px; height: 44px; border-radius: 50%; background: rgba(86, 83, 90, .78); color: #fff; font-size: 20px; font-weight: 700; display: grid; place-items: center; box-shadow: 0 8px 20px rgba(0,0,0,.35); transition: background .2s, transform .2s; }
+.lb__nav:hover { background: var(--red); transform: translateY(-50%) scale(1.08); }
+.lb__nav--prev { left: 18px; }
+.lb__nav--next { right: 18px; }
+
+/* 하단 1열 썸네일 바 + 좌우 이동 버튼 */
+.lb__bar { display: flex; align-items: center; gap: 10px; max-width: min(94vw, 820px); width: 100%; justify-content: center; }
+.lb__tbtn { flex: none; width: 34px; height: 34px; border-radius: 50%; background: rgba(255,255,255,.92); color: var(--ink); font-size: 16px; font-weight: 800; display: grid; place-items: center; box-shadow: 0 6px 16px rgba(0,0,0,.3); transition: background .2s, color .2s, transform .2s; }
+.lb__tbtn:hover { background: var(--red); color: #fff; transform: scale(1.08); }
+.lb__strip { display: flex; flex-wrap: nowrap; gap: 10px; overflow-x: auto; padding: 6px 4px; scrollbar-width: none; scroll-behavior: smooth; }
+.lb__strip::-webkit-scrollbar { display: none; }
+.lb__th { flex: none; width: 68px; height: 68px; padding: 3px; border-radius: 14px; background: rgba(255,255,255,.85); border: 2.5px solid transparent; opacity: .62; transition: all .2s ease; overflow: hidden; }
+.lb__th img { width: 100%; height: 100%; object-fit: cover; border-radius: 10px; }
+.lb__th:hover { opacity: .92; transform: translateY(-2px); }
+.lb__th.is-active { opacity: 1; border-color: var(--red); background: #fff; transform: translateY(-3px) scale(1.04); box-shadow: 0 10px 22px -8px rgba(255, 165, 194, .85); }
+
+/* ---------- footer ---------- */
+.ft { position: relative; --bg: #56535A; background: #56535A; color: #56535A; text-align: center; }
+.ft__in { position: relative; z-index: 2; padding: 80px 0 64px; }
+.ft b { display: block; font: 52px/1 var(--serif); color: #FFA5C2; }
+.ft p { margin-top: 10px; font: 700 26px/1.2 var(--sc); color: #FFFFFF; text-shadow: 0 4px 14px rgba(86, 83, 90, .3); }
+.ft small { display: block; margin-top: 16px; font-size: 13px; color: #FFFFFF; }
+
+/* =========================================================
+   RESPONSIVE
+   ========================================================= */
+@media (max-width: 1024px) { .top__nav { display: none; } }
+@media (max-width: 900px) {
+  .sec { padding: 84px 0; }
+  .hero__in { grid-template-columns: 1fr; padding: 30px 0 64px; gap: 44px; }
+  .hero__pic { margin: 0 6px 10px; }
+  .intro, .ev, .od, .pflow, .nt { grid-template-columns: minmax(0, 1fr); }
+  .vid__list { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .sg--4, .cg { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .sale-wrap { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .ps { grid-template-columns: repeat(3, minmax(0, 1fr)); row-gap: 28px; }
+  .ps::before { display: none; }
+  .nt__nav { flex-direction: row; overflow-x: auto; scrollbar-width: none; margin: 0 -20px; padding: 0 20px 4px; }
+  .nt__nav::-webkit-scrollbar { display: none; }
+  .nt__nav button { flex: none; background: rgba(255,255,255,.7); }
+  .plans, .groups { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .bases { grid-template-columns: 1fr; }
+}
+@media (max-width: 640px) {
+  .wrap { width: calc(100% - 32px); }
+  .sec { padding: 72px 0; }
+  .sh { margin-bottom: 32px; }
+  .sh__lede { font-size: 14.5px; }
+  .top { height: 64px; }
+  .top__logo { font-size: 24px; }
+  .lang-switch { padding: 4px 9px; font-size: 11.5px; gap: 3px; }
+  .hero__title { font-size: 76px; }
+  .hero__frame { padding: 7px; border-radius: 20px; }
+  .hero__frame img { border-radius: 14px; }
+  .intro__card, .slot { padding: 28px 22px; border-radius: 20px; }
+  .mg { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; }
+  .sg { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+  .sg--4 { gap: 14px; }
+  .sc { padding: 7px 7px 14px; border-radius: 18px; }
+  .sc__img { border-radius: 12px; }
+  .sc__meta { padding: 12px 5px 0; }
+  .sc__name { font-size: 15px; }
+  .sc__desc { font-size: 12.5px; }
+  .sale-wrap { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+  .vid__frame { border-radius: 16px; }
+  .vid__list { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
+  .ev__body { padding: 22px 20px 24px; }
+  .ev__row { grid-template-columns: 78px 1fr; font-size: 14px; }
+  .nb { padding: 24px 20px 20px; }
+  .nt__panel { padding: 28px 22px; border-radius: 20px; }
+  .nt__nav { margin: 0 -16px; padding: 0 16px 4px; }
+  .nt__panel h4 { font-size: 19px; }
+  .ps { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .pflow { padding: 26px 22px; border-radius: 20px; }
+  .cg { gap: 14px; }
+  .ct { padding: 7px; border-radius: 18px; }
+  .ct__img { border-radius: 12px; }
+  .ct__info { padding: 12px; }
+  .ct__info p { font-size: 11.5px; }
+  .ct__name { font-size: 14.5px; padding: 10px 4px 3px; }
+  .plans, .groups { grid-template-columns: 1fr; }
+  .plan { padding: 26px 22px 24px; }
+  .plan__price { font-size: 28px; }
+  .grp { padding: 20px 20px 10px; }
+  .ob { padding: 26px 20px; border-radius: 20px; }
+  .fg, .ckg { grid-template-columns: 1fr; }
+  .rc__hd, .rc__list, .rc__btns, .rc__tot, .rc__txt { padding-left: 22px; padding-right: 22px; }
+  .lb__th { width: 54px; height: 54px; border-radius: 10px; }
+  .lb__nav { width: 36px; height: 36px; font-size: 17px; }
+  .lb__nav--prev { left: 10px; }
+  .lb__nav--next { right: 10px; }
+}
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }
+.sec > .wrap { z-index: 2; }
+
+/* 가독성 보완 & 애니메이션 */
+.card, .sc, .grp, .plan, .ct, .nb { border-color: #FFE8F0; box-shadow: 0 2px 0 rgba(255,255,255,.6) inset, 0 26px 48px -30px rgba(86, 83, 90, .42); }
+.sh__lede { color: #56535A; }
+.nt__nav button { background: rgba(255,255,255,.75); border: 1px solid #FFE8F0; color: #56535A; }
+.nt__nav button:hover { background: #fff; }
+.nt__nav button[aria-selected="true"] { border-color: var(--char); }
+.nt__nav button i { color: #FFA5C2; }
+.nt__panel h4 { border-bottom-color: #FFE8F0; }
+.ev__row { border-bottom-style: solid; border-bottom-color: #FFE8F0; }
+.ev__row > b { color: #56535A; }
+.nb li { border-bottom-style: solid; border-bottom-color: #FFE8F0; }
+.gi { border-bottom-style: solid; border-bottom-color: #FFE8F0; }
+.gi p { color: #56535A; }
+.ck { border-bottom-style: solid; border-bottom-color: #FFE8F0; }
+.slot__note, .pflow { border: 1px solid #FFE8F0; }
+.sc__desc { color: #56535A; }
+
+@keyframes up { from { opacity: 0; transform: translateY(24px); } to { opacity: 1; transform: none; } }
+@keyframes floaty { 0%, 100% { transform: rotate(1.2deg) translateY(0); } 50% { transform: rotate(.4deg) translateY(-10px); } }
+@keyframes sway { 0%, 100% { transform: rotate(-6deg) translateY(0); } 50% { transform: rotate(-3deg) translateY(-4px); } }
+.hero__eye, .hero__title, .hero__sub, .hero__slot, .hero__cta, .hero__pic { animation: up .9s cubic-bezier(.2,.7,.2,1) both; }
+.hero__title { animation-delay: .08s; }
+.hero__sub { animation-delay: .16s; }
+.hero__pic { animation-delay: .2s; }
+.hero__frame { animation: floaty 7s ease-in-out 1.2s infinite; }
+.hero__title i { animation: sway 5s ease-in-out infinite; }
+.sec--dark .sh__ttl, .sec--dark .sh__lede { color: #FFFFFF; }
+.sec--dark .sh__en { color: #FFA5C2; }
+.addon-hd, .addon-hd:hover, .grp, .grp--event, .ob:has(#applyAddonBody) { background: #F4F4F4; border-color: #D9D9D9; }
+.sh__ttl { font-family: var(--sans); font-weight: 800; }
+.hero .snow { opacity: .4; }
+.hero__clouds { opacity: .12; }
+.top__nav a:hover, .top__nav a:focus-visible { background: #FFA5C2; color: #FFFFFF; }
+.sh__en { color: #FFC6D9; }
+.sec--dark .sh__en { color: #FFC6D9; }
+/* glass */
+#notice .nt__panel, #notice .nt__nav button { border-radius: 8px; background: linear-gradient(180deg, rgba(255,255,255,.95), rgba(255,255,255,.7)); border: 1px solid #FFFFFF; box-shadow: 0 0 0 1px rgba(86,83,90,.1), inset 0 1px 0 #fff, 0 10px 24px -16px rgba(86,83,90,.4); }
+#notice .nt__nav button[aria-selected="true"] { background: linear-gradient(180deg, #6B686E, #56535A); border-color: #78737A; }
+#notice .nt__panel p.is-note { border-radius: 6px; }
+/* liquid glass: language switch & top nav */
+.lang-switch, .top__nav { background: linear-gradient(135deg, rgba(255,255,255,.3), rgba(255,255,255,.08) 45%, rgba(255,255,255,.2)); -webkit-backdrop-filter: blur(10px) saturate(1.8); backdrop-filter: blur(10px) saturate(1.8); border: 1px solid rgba(255,255,255,.35); box-shadow: inset 1.5px 1.5px 1px rgba(255,255,255,.65), inset -1.5px -1.5px 1px rgba(255,255,255,.35), inset 0 0 14px rgba(255,255,255,.22), 0 12px 32px -12px rgba(0,0,0,.4); }
+.lang-switch, .lang-switch button, .lang-switch button:hover, .top__nav a { color: #FFFFFF; }
+.lang-switch button[aria-pressed="true"] { background: rgba(255,255,255,.34); box-shadow: inset 1px 1px 1px rgba(255,255,255,.8), inset -1px -1px 1px rgba(255,255,255,.4); }
+.top__nav a:hover, .top__nav a:focus-visible { background: rgba(255,165,194,.75); color: #FFFFFF; box-shadow: inset 1px 1px 1px rgba(255,255,255,.8), inset -1px -1px 1px rgba(255,255,255,.4); }
+/* liquid glass: add-on & notice boxes */
+.addon-hd, .addon-hd:hover, .grp, .grp--event, .ob:has(#applyAddonBody), #notice .nt__panel, #notice .nt__nav button { border-radius: 24px; background: linear-gradient(135deg, rgba(255,255,255,.85), rgba(244,244,244,.55) 45%, rgba(255,255,255,.8)); -webkit-backdrop-filter: blur(14px) saturate(1.6); backdrop-filter: blur(14px) saturate(1.6); border: 1px solid rgba(86,83,90,.14); box-shadow: inset 2px 2px 1px #FFFFFF, inset -2px -2px 1px rgba(255,255,255,.9), inset 0 0 18px rgba(86,83,90,.08), 0 16px 36px -18px rgba(86,83,90,.38); }
+#notice .nt__nav button[aria-selected="true"] { background: rgba(86,83,90,.82); box-shadow: inset 1.5px 1.5px 1px rgba(255,255,255,.55), inset -1.5px -1.5px 1px rgba(255,255,255,.25), 0 14px 28px -16px rgba(86,83,90,.7); }
+/* liquid glass: fold buttons & video */
+.toggle-pill { background: linear-gradient(135deg, rgba(255,255,255,.9), rgba(244,244,244,.5) 45%, rgba(255,255,255,.85)); border: 1px solid rgba(86,83,90,.16); box-shadow: inset 1.5px 1.5px 1px #FFFFFF, inset -1.5px -1.5px 1px #FFFFFF, 0 8px 18px -10px rgba(86,83,90,.5); }
+#video .vid { padding: 16px; border-radius: 32px; background: linear-gradient(135deg, rgba(255,255,255,.3), rgba(255,255,255,.08) 45%, rgba(255,255,255,.2)); border: 1px solid rgba(255,255,255,.3); box-shadow: inset 2px 2px 1px rgba(255,255,255,.6), inset -2px -2px 1px rgba(255,255,255,.3), inset 0 0 22px rgba(255,255,255,.18), 0 24px 48px -24px rgba(0,0,0,.5); }
+#video .vid__th { border: 1px solid rgba(255,255,255,.55); padding: 4px; background: rgba(255,255,255,.22); }
+#video .vid__th img { border-radius: 10px; }
+#video .vid__th[aria-current="true"] { border: 2px solid #FFA5C2; background: rgba(255,165,194,.45); }
+/* liquid glass: page background & intro */
+#intro .card { border-radius: 30px; background: linear-gradient(135deg, rgba(255,255,255,.8), rgba(255,255,255,.35) 45%, rgba(255,255,255,.75)); -webkit-backdrop-filter: blur(14px) saturate(1.6); backdrop-filter: blur(14px) saturate(1.6); border: 1px solid rgba(86,83,90,.14); box-shadow: inset 2px 2px 1px #FFFFFF, inset -2px -2px 1px rgba(255,255,255,.9), inset 0 0 22px rgba(86,83,90,.08), 0 22px 46px -22px rgba(86,83,90,.4); }
+#intro .mt, #intro .slot__note { box-shadow: inset 1.5px 1.5px 1px #FFFFFF, inset -1.5px -1.5px 1px rgba(255,255,255,.8), 0 8px 18px -12px rgba(86,83,90,.45); }
+</style>
+</head>
+<body>
+
+<!-- ======================= HERO ======================= -->
+<header class="hero" id="top">
+  <div class="hero__clouds" aria-hidden="true"></div>
+  <div class="snow" aria-hidden="true"></div>
+  <div class="wrap">
+    <div class="top">
+      <div class="top__left">
+        <div class="lang-switch" role="group" aria-label="Language switch">
+          <button type="button" data-lang="ko" aria-pressed="true">한국어</button>
+          <span>:</span>
+          <button type="button" data-lang="ja" aria-pressed="false">日本語</button>
+          <span>:</span>
+          <button type="button" data-lang="en" aria-pressed="false">EN</button>
+        </div>
+        <a class="top__logo" href="#top" data-go="top">cooing</a>
+      </div>
+      <nav class="top__nav" aria-label="섹션 이동">
+        <a href="#intro" data-go="intro" data-i18n="nav_slot">슬롯</a>
+        <a href="#poster" data-go="poster" data-i18n="nav_poster">포스터</a>
+        <a href="#video" data-go="video" data-i18n="nav_video">작업 영상</a>
+        <a href="#notice" data-go="notice" data-i18n="nav_notice">공지사항</a>
+        <a href="#price" data-go="price" data-i18n="nav_price">가격</a>
+        <a href="#apply" data-go="apply" data-i18n="nav_apply">신청</a>
+      </nav>
+    </div>
+    <div class="hero__in">
+      <div>
+        <p class="hero__eye">Live2D Illustration Commission</p>
+        <h1 class="hero__title">cooing<i aria-hidden="true">snowy days</i></h1>
+        <p class="hero__sub" data-i18n-html="hero_sub">방송용 버츄얼 캐릭터 <span>Live2D 일러스트</span> 커미션</p>
+      </div>
+      <div class="hero__pic">
+        <div class="hero__frame">
+          <img src="images/banner/banner.png" alt="cooing 대표 일러스트" fetchpriority="high">
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="wave-b wave-b2" aria-hidden="true"></div>
+  <div class="wave-b" aria-hidden="true"></div>
+</header>
+
+<main id="app">
+<!-- ======================= 소개 & 슬롯 ======================= -->
+<section class="sec sec--white" id="intro">
+  <div class="wrap">
+    <div class="sh"><div><h2 class="sh__ttl"><span class="sh__t" data-i18n="sec_intro">소개 및 작업 슬롯</span><i class="sh__en" aria-hidden="true">hello</i></h2></div></div>
+    <div class="intro">
+      <div class="card intro__card" id="introText"></div>
+      <div class="card slot">
+        <div class="slot__hd"><b id="slotTitle">작업 슬롯 현황</b><div class="slot__legend"><span><i></i><span data-i18n="slot_open">예약 가능</span></span><span><i></i><span data-i18n="slot_closed">마감</span></span></div></div>
+        <p class="slot__now" id="slotNow"></p>
+        <div class="mg" id="slotCal"></div>
+        <div id="slotNote"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ======================= 포스터 ======================= -->
+<section class="sec wv" id="poster">
+  <div class="wrap">
+    <div class="sh">
+      <div><h2 class="sh__ttl"><span class="sh__t" data-i18n="sec_poster">포스터 및 사진</span><i class="sh__en" aria-hidden="true">poster</i></h2><p class="sh__lede" data-i18n="lede_poster">이미지를 누르면 크게 볼 수 있어요.</p></div>
+      <div class="chips-f" id="filter" role="group" aria-label="성별 필터" hidden>
+        <button type="button" data-f="all" aria-pressed="true" data-i18n="filter_all">전체</button>
+        <button type="button" data-f="f" aria-pressed="false" data-i18n="filter_f">여캐</button>
+        <button type="button" data-f="m" aria-pressed="false" data-i18n="filter_m">남캐</button>
+      </div>
+    </div>
+    <div class="sg" id="posterGrid"></div>
+  </div>
+</section>
+
+<!-- ======================= 작업 영상 ======================= -->
+<section class="sec sec--dark wv" id="video">
+  <div class="wrap">
+    <div class="sh"><div><h2 class="sh__ttl"><span class="sh__t" data-i18n="sec_video">작업 영상</span><i class="sh__en" aria-hidden="true">works</i></h2><p class="sh__lede" data-i18n="lede_video">아래 목록에서 영상을 골라 재생해 보세요.</p></div></div>
+    <div id="videoBox"></div>
+  </div>
+</section>
+
+<!-- ======================= 판매 모델 ======================= -->
+<section class="sec sec--white wv" id="sale">
+  <div class="wrap">
+    <div class="sh"><div><h2 class="sh__ttl"><span class="sh__t" id="saleTitle">판매 모델</span><i class="sh__en" aria-hidden="true">for sale</i></h2><p class="sh__lede" id="saleSub"></p></div></div>
+    <div class="sale-wrap" id="saleGrid"></div>
+  </div>
+</section>
+
+<!-- ======================= 표정 · 디자인 ======================= -->
+<section class="sec wv" id="face">
+  <div class="wrap">
+    <div class="sh"><div><h2 class="sh__ttl"><span class="sh__t" data-i18n="sec_sample">표정 · 디자인 샘플</span><i class="sh__en" aria-hidden="true">samples</i></h2><p class="sh__lede" data-i18n="lede_poster">이미지를 누르면 크게 볼 수 있어요.</p></div></div>
+    <div class="subblock">
+      <h3 class="subttl"><span data-i18n="sub_expr">표정 샘플</span> <small>Expressions</small></h3>
+      <p class="subnote" data-i18n="note_expr">없는 표정도 의뢰 가능합니다.</p>
+      <div class="sg sg--4" id="faceGrid"></div>
+    </div>
+    <div class="subblock">
+      <h3 class="subttl"><span data-i18n="sub_design">디자인 샘플</span> <small>Design</small></h3>
+      <div class="sg" id="designGrid"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ======================= 이벤트 ======================= -->
+<section class="sec sec--white wv" id="event">
+  <div class="wrap">
+    <div class="sh"><div><h2 class="sh__ttl"><span class="sh__t" data-t="event">진행 중인 이벤트</span><i class="sh__en" aria-hidden="true">event</i></h2></div></div>
+    <div class="ev" id="eventBox"></div>
+  </div>
+</section>
+
+<!-- ======================= 공지사항 ======================= -->
+<section class="sec sec--cream wv" id="notice">
+  <div class="wrap">
+    <div class="sh"><div><h2 class="sh__ttl"><span class="sh__t" data-t="notice">작업 공지사항</span><i class="sh__en" aria-hidden="true">notice</i></h2><p class="sh__lede" data-i18n="lede_notice">의뢰 전에 꼭 읽어 주세요.</p></div></div>
+    <div class="nt" data-tabs>
+      <div class="nt__nav" role="tablist" aria-label="공지 항목" id="noticeNav"></div>
+      <div class="stack" id="noticeBody"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ======================= 작업 과정 ======================= -->
+<section class="sec sec--white wv" id="process">
+  <div class="wrap">
+    <div class="sh"><div><h2 class="sh__ttl"><span class="sh__t" data-t="process">작업 과정</span><i class="sh__en" aria-hidden="true">process</i></h2></div></div>
+    <div id="processBox"></div>
+  </div>
+</section>
+
+<!-- ======================= 협업 작가 ======================= -->
+<section class="sec wv" id="collab">
+  <div class="wrap">
+    <div class="sh"><div><h2 class="sh__ttl"><span class="sh__t" data-i18n="sec_collab">리깅 협업 작가</span><i class="sh__en" aria-hidden="true">collaborators</i></h2><p class="sh__lede" data-i18n="lede_collab">작가님을 누르면 협업 혜택과 페이지 이동 버튼이 나와요.</p></div></div>
+    <div class="cg" id="collabGrid"></div>
+  </div>
+</section>
+
+<!-- ======================= 가격 ======================= -->
+<section class="sec sec--white wv" id="price">
+  <div class="wrap">
+    <div class="sh"><div><h2 class="sh__ttl"><span class="sh__t" data-i18n="sec_price">가격 안내</span><i class="sh__en" aria-hidden="true">price</i></h2><p class="sh__lede" data-i18n="lede_price">기본 일러스트를 고른 뒤, 필요한 추가 옵션을 더해 주세요.</p></div></div>
+    <div class="plans" id="plans"></div>
+
+    <div class="addon-hd" id="priceAddonToggle" role="button" tabindex="0" aria-expanded="true" aria-controls="menuBox">
+      <h3><small>Add-ons</small><span data-t="menu">추가 옵션</span></h3>
+      <div class="addon-hd__right">
+        <p id="menuSub"></p>
+        <span class="toggle-pill"><span class="toggle-lbl" data-i18n="btn_fold">접기</span> <i>▼</i></span>
+      </div>
+    </div>
+    <div class="groups" id="menuBox"></div>
+  </div>
+</section>
+
+<!-- ======================= 신청 ======================= -->
+<section class="sec wv" id="apply">
+  <div class="wrap">
+    <div class="sh"><div><h2 class="sh__ttl"><span class="sh__t" data-t="apply">신청 문의</span><i class="sh__en" aria-hidden="true">order</i></h2><p class="sh__lede" id="applySub">원하는 항목을 고르면 합계와 문의 텍스트가 자동으로 만들어집니다.</p></div></div>
+    <div class="od" id="applyBox"></div>
+  </div>
+</section>
+</main>
+
+<!-- ======================= 갤러리 라이트박스 모달 ======================= -->
+<div class="lb" id="lightbox" role="dialog" aria-modal="true" aria-hidden="true">
+  <button type="button" class="lb__close" id="lbClose" aria-label="닫기">×</button>
+  <div class="lb__stage">
+    <div class="lb__card">
+      <button type="button" class="lb__nav lb__nav--prev" id="lbPrev" aria-label="이전 이미지">&#10094;</button>
+      <img class="lb__img" id="lbImg" src="" alt="">
+      <button type="button" class="lb__nav lb__nav--next" id="lbNext" aria-label="다음 이미지">&#10095;</button>
+      <div class="lb__cap" id="lbCap"></div>
+    </div>
+  </div>
+  <div class="lb__bar">
+    <button type="button" class="lb__tbtn" id="lbThumbPrev" aria-label="이전 목록">&#10094;</button>
+    <div class="lb__strip" id="lbStrip"></div>
+    <button type="button" class="lb__tbtn" id="lbThumbNext" aria-label="다음 목록">&#10095;</button>
+  </div>
+</div>
+
+<footer class="ft wv">
+  <div class="snow" aria-hidden="true"></div>
+  <div class="ft__in">
+    <b>cooing</b>
+    <p>thank you for visiting</p>
+    <small>Live2D Illustration Commission</small>
+  </div>
+</footer>
+
+<script>
+(function () {
+  var DATA = null;
+  var LANG = 'ko';
+
+  var UI = {
+    ko: {
+      nav_slot: '슬롯', nav_poster: '포스터', nav_video: '작업 영상', nav_notice: '공지사항', nav_price: '가격', nav_apply: '신청',
+      hero_sub: '방송용 버츄얼 캐릭터 <span>Live2D 일러스트</span> 커미션',
+      sec_intro: '소개 및 작업 슬롯', slot_open: '예약 가능', slot_closed: '마감',
+      slot_avail_tpl: '<em>{r}</em> 예약 가능해요<i aria-hidden="true">open slots</i>',
+      slot_full: '지금은 모든 슬롯이 <em>마감</em>되었어요<i aria-hidden="true">sold out</i>',
+      month_unit: '월',
+      sec_poster: '포스터 및 사진', lede_poster: '이미지를 누르면 크게 볼 수 있어요.',
+      filter_all: '전체', filter_f: '여캐', filter_m: '남캐',
+      badge_sale: '판매중', badge_sold: '판매완료', badge_soon: '준비중',
+      sec_video: '작업 영상', lede_video: '아래 목록에서 영상을 골라 재생해 보세요.',
+      sec_sample: '표정 · 디자인 샘플', sub_expr: '표정 샘플', note_expr: '없는 표정도 의뢰 가능합니다.', sub_design: '디자인 샘플',
+      ev_type: '종류', ev_period: '기간', ev_content: '이벤트 내용', ev_guide: '안내', ev_closed: '이벤트가 종료되었습니다', ev_note_idx: '안내 ',
+      lede_notice: '의뢰 전에 꼭 읽어 주세요.',
+      sec_collab: '리깅 협업 작가', lede_collab: '작가님을 누르면 협업 혜택과 페이지 이동 버튼이 나와요.', collab_link: '작가님 페이지 →',
+      sec_price: '가격 안내', lede_price: '기본 일러스트를 고른 뒤, 필요한 추가 옵션을 더해 주세요.', base_tag: '기본 일러스트',
+      btn_fold: '접기', btn_unfold: '펼치기',
+      ap_01: '기본 정보', ap_nick: '방송 닉네임', ap_nick_ph: '예: 미작성',
+      ap_plat: '방송 플랫폼 & 닉네임', ap_plat_ph: '예: 치지직 / 유튜브 / 트위치 등',
+      ap_debut: '희망 마감일 / 데뷔 예정일', ap_debut_ph: '예: 2025-02-14',
+      ap_collab: '협업작가 선택', ap_biz: '기업세 / 개인세',
+      ap_look: '캐릭터 외관 설정', ap_look_ph: '성별, 나이 및 키, 정확한 색상정보, 의상, 성격, 분위기, 체형, 표정 등을 작성해주세요.',
+      ap_copy: '저작권 구매 여부', ap_priv: '비공개 항목', ap_sel_ph: '선택해 주세요',
+      ap_02: '기본 옵션', ap_req: '필수',
+      ap_03: '표정 옵션', ap_03_h: '원하는 표정을 눌러 선택해 주세요.',
+      ap_04: '추가 옵션', ap_04_h: '의상 · 헤어는 먼저 문의 후 선택해 주세요.',
+      ap_05: '기타 문의내용', ap_05_ph: '기타 요청사항이 있으면 작성해주세요. 없으면 비워두셔도 됩니다.',
+      rc_title: '문의 요약', rc_sub: '선택한 항목과 합계가 문의 텍스트에 들어가요',
+      rc_empty: '선택된 항목이 없습니다.', rc_tot: '선택 합계',
+      rc_toast: '복사 완료! 문의 창에 붙여 넣어 주세요', rc_reset: '초기화', rc_copy: '문의 내용 복사', rc_txt: '문의 텍스트'
+    },
+    ja: {
+      nav_slot: 'スロット', nav_poster: 'ポスター', nav_video: '制作動画', nav_notice: '注意事項', nav_price: '料金', nav_apply: 'ご依頼',
+      hero_sub: '配信用バーチャルキャラクター <span>Live2Dイラスト</span> コミッション',
+      sec_intro: '紹介および作業スロット', slot_open: '予約可能', slot_closed: '締切',
+      slot_avail_tpl: '<em>{r}</em> ご予約可能です<i aria-hidden="true">open slots</i>',
+      slot_full: '現在すべてのスロットが<em>満員</em>です<i aria-hidden="true">sold out</i>',
+      month_unit: '月',
+      sec_poster: 'ポスター・イラスト', lede_poster: '画像をクリックすると拡大表示できます。',
+      filter_all: 'すべて', filter_f: '女性キャラ', filter_m: '男性キャラ',
+      badge_sale: '販売中', badge_sold: '販売終了', badge_soon: '準備中',
+      sec_video: '制作動画', lede_video: '下のリストから動画を選んで再生してください。',
+      sec_sample: '表情・デザインサンプル', sub_expr: '表情サンプル', note_expr: 'サンプルにない表情もご依頼可能です。', sub_design: 'デザインサンプル',
+      ev_type: '種類', ev_period: '期間', ev_content: 'イベント内容', ev_guide: 'ご案内', ev_closed: 'イベントは終了いたしました', ev_note_idx: '案内 ',
+      lede_notice: 'ご依頼前に必ずお読みください。',
+      sec_collab: 'モデリングコラボ作家', lede_collab: '作家様をクリックするとコラボ特典とページリンクが表示されます。', collab_link: '作家ページへ →',
+      sec_price: '料金案内', lede_price: '基本イラストを選択後、必要な追加オプションをお選びください。', base_tag: '基本イラスト',
+      btn_fold: '閉じる', btn_unfold: '開く',
+      ap_01: '基本情報', ap_nick: '活動名（ニックネーム）', ap_nick_ph: '例：未定',
+      ap_plat: '配信プラットフォーム＆アカウント', ap_plat_ph: '例：YouTube / Twitch / CHZZK など',
+      ap_debut: '希望納期 / デビュー予定日', ap_debut_ph: '例：2025-02-14',
+      ap_collab: 'コラボ作家選択', ap_biz: '企業勢 / 個人勢',
+      ap_look: 'キャラクター外見設定', ap_look_ph: '性別、年齢・身長、正確なカラー情報、衣装、性格、雰囲気、体型、表情などをご記入ください。',
+      ap_copy: '著作権購入の有無', ap_priv: '非公開オプション', ap_sel_ph: '選択してください',
+      ap_02: '基本オプション', ap_req: '必須',
+      ap_03: '表情オプション', ap_03_h: 'ご希望の表情をクリックして選択してください。',
+      ap_04: '追加オプション', ap_04_h: '衣装・ヘアは事前にお問い合わせの上ご選択ください。',
+      ap_05: 'その他お問い合わせ内容', ap_05_ph: 'その他ご要望があればご記入ください。なければ空欄で構いません。',
+      rc_title: 'お見積り概要', rc_sub: '選択項目と合計金額が問い合わせ文に反映されます',
+      rc_empty: '選択された項目がありません。', rc_tot: '選択合計',
+      rc_toast: 'コピー完了！問い合わせ窓口に貼り付けてください', rc_reset: 'リセット', rc_copy: '内容をコピー', rc_txt: 'お問い合わせテキスト'
+    },
+    en: {
+      nav_slot: 'Slots', nav_poster: 'Posters', nav_video: 'Videos', nav_notice: 'Notice', nav_price: 'Pricing', nav_apply: 'Order',
+      hero_sub: 'VTuber Virtual Character <span>Live2D Illustration</span> Commission',
+      sec_intro: 'Introduction & Work Slots', slot_open: 'Open', slot_closed: 'Closed',
+      slot_avail_tpl: 'Slots open for <em>{r}</em><i aria-hidden="true">open slots</i>',
+      slot_full: 'All slots are currently <em>closed</em><i aria-hidden="true">sold out</i>',
+      month_unit: 'M',
+      sec_poster: 'Posters & Gallery', lede_poster: 'Click any image to view full size.',
+      filter_all: 'All', filter_f: 'Female', filter_m: 'Male',
+      badge_sale: 'For Sale', badge_sold: 'Sold Out', badge_soon: 'Soon',
+      sec_video: 'Showcase Videos', lede_video: 'Select a video from the list below to play.',
+      sec_sample: 'Expression & Design Samples', sub_expr: 'Expression Samples', note_expr: 'Custom expressions not shown here can also be requested.', sub_design: 'Design Samples',
+      ev_type: 'Type', ev_period: 'Period', ev_content: 'Details', ev_guide: 'Guide', ev_closed: 'This event has ended', ev_note_idx: 'Note ',
+      lede_notice: 'Please read carefully before commissioning.',
+      sec_collab: 'Rigging Collaborators', lede_collab: 'Click an artist card to view collaboration discounts and links.', collab_link: 'Artist Page →',
+      sec_price: 'Pricing Guide', lede_price: 'Choose a base illustration package and add any extra options.', base_tag: 'Base Illustration',
+      btn_fold: 'Collapse', btn_unfold: 'Expand',
+      ap_01: 'Basic Info', ap_nick: 'Streamer Nickname', ap_nick_ph: 'e.g. TBD',
+      ap_plat: 'Platform & Handle', ap_plat_ph: 'e.g. YouTube / Twitch / CHZZK',
+      ap_debut: 'Desired Deadline / Debut Date', ap_debut_ph: 'e.g. 2025-02-14',
+      ap_collab: 'Collaborator Rigger', ap_biz: 'Corporate / Individual',
+      ap_look: 'Character Appearance', ap_look_ph: 'Describe gender, age/height, exact colors, outfit, personality, vibe, body type, expressions, etc.',
+      ap_copy: 'Commercial Rights', ap_priv: 'Privacy Option', ap_sel_ph: 'Please select',
+      ap_02: 'Base Option', ap_req: 'Required',
+      ap_03: 'Expression Options', ap_03_h: 'Click to select desired expressions.',
+      ap_04: 'Add-on Options', ap_04_h: 'Please inquire first before selecting outfit/hair options.',
+      ap_05: 'Additional Notes', ap_05_ph: 'Write any extra requests here, or leave blank.',
+      rc_title: 'Order Summary', rc_sub: 'Selected items and total are automatically formatted',
+      rc_empty: 'No items selected.', rc_tot: 'Estimated Total',
+      rc_toast: 'Copied! Please paste into your inquiry message', rc_reset: 'Reset', rc_copy: 'Copy Inquiry', rc_txt: 'Inquiry Text'
+    }
+  };
+
+  function T(k) { return (UI[LANG] && UI[LANG][k]) || UI.ko[k] || ''; }
+  function $(s, r) { return (r || document).querySelector(s); }
+  function $$(s, r) { return Array.prototype.slice.call((r || document).querySelectorAll(s)); }
+  function L(f) {
+    if (!f) return '';
+    if (typeof f === 'string' || Array.isArray(f)) return f;
+    return f[LANG] || f.ko || '';
+  }
+  function A(f) { var v = L(f); return Array.isArray(v) ? v : (v ? [v] : []); }
+  function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
+  function br(s) { return esc(s).replace(/\n/g, '<br>'); }
+  function won(n) { n = Number(n || 0); return (n < 0 ? '-₩' : '₩') + Math.abs(n).toLocaleString('ko-KR'); }
+
+  /* ---------- 통합 가격 포맷터 (price 숫자 -> 화면 표시 문자열 자동 생성) ---------- */
+  function formatPrice(item, opts) {
+    opts = opts || {};
+    if (!item) return '';
+    if (item.priceText) return item.priceText;
+    var p = Number(item.price || 0);
+    var suffix = item.priceSuffix || '';
+    if (opts.hideZero && p === 0 && !suffix) return '';
+    var txt = won(p) + suffix;
+    return opts.bracket ? '[' + txt + ']' : txt;
+  }
+
+  /* ---------- 만원 단위 표기 (저작권 표 / 협업작가 카드용) ---------- */
+  function formatManwon(n) {
+    n = Math.abs(Number(n || 0));
+    if (LANG === 'ko') return (n >= 10000 && n % 10000 === 0 ? (n / 10000) + '만원' : n.toLocaleString('ko-KR') + '원');
+    if (LANG === 'ja') return (n >= 10000 && n % 10000 === 0 ? (n / 10000) + '万ウォン' : n.toLocaleString('ja-JP') + 'ウォン');
+    return won(n);
+  }
+
+  function setText(sel, v) { $$(sel).forEach(function (el) { if (v) el.textContent = v; }); }
+  function pad(n) { return String(n).padStart(2, '0'); }
+
+  /* ---------- 언어 전환 적용 ---------- */
+  function applyStaticI18n() {
+    document.documentElement.lang = LANG;
+    $$('[data-i18n]').forEach(function (el) {
+      el.textContent = T(el.getAttribute('data-i18n'));
+    });
+    $$('[data-i18n-html]').forEach(function (el) {
+      el.innerHTML = T(el.getAttribute('data-i18n-html'));
+    });
+    var pToggle = $('#priceAddonToggle');
+    if (pToggle) {
+      var exp = pToggle.getAttribute('aria-expanded') === 'true';
+      pToggle.querySelector('.toggle-lbl').textContent = exp ? T('btn_fold') : T('btn_unfold');
+    }
+  }
+
+  $$('.lang-switch button').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var next = btn.getAttribute('data-lang');
+      if (next === LANG) return;
+      LANG = next;
+      $$('.lang-switch button').forEach(function (b) {
+        b.setAttribute('aria-pressed', b === btn ? 'true' : 'false');
+      });
+      renderAll();
+    });
+  });
+
+  /* ---------- 섹션 이동 ---------- */
+  $$('[data-go]').forEach(function (a) {
+    a.addEventListener('click', function (e) {
+      var el = document.getElementById(a.getAttribute('data-go')); if (!el) return;
+      e.preventDefault(); el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    });
+  });
+
+  /* ---------- 공통 탭 ---------- */
+  document.addEventListener('click', function (e) {
+    var b = e.target.closest('[data-tab]'); if (!b) return;
+    var box = b.closest('[data-tabs]'), id = b.getAttribute('data-tab');
+    $$('[data-tab]', box).forEach(function (x) { x.setAttribute('aria-selected', x === b ? 'true' : 'false'); });
+    $$('[data-panel]', box).forEach(function (p) { p.classList.toggle('is-on', p.getAttribute('data-panel') === id); });
+  });
+
+  /* =========================================================
+     갤러리 라이트박스 뷰어 (포스터 / 표정 / 디자인 / 판매모델)
+     ========================================================= */
+  var lbState = { items: [], index: 0, open: false };
+
+  function openGallery(group, idx) {
+    if (!DATA) return;
+    var list = [];
+    if (group === 'poster') {
+      var activeBtn = $('#filter button[aria-pressed="true"]');
+      var f = activeBtn ? activeBtn.getAttribute('data-f') : 'all';
+      list = (DATA.posters || []).filter(function (p) {
+        return f === 'all' || p.gender === f;
+      }).map(function (p) {
+        return { src: p.image, title: L(p.name), no: String(p.no || '').replace('NO.', 'No.') };
+      });
+    } else if (group === 'face') {
+      list = ((DATA.samples && DATA.samples.expressions) || []).map(function (it) {
+        return { src: it.image, title: L(it.name), no: it.no || '' };
+      });
+    } else if (group === 'design') {
+      list = ((DATA.samples && DATA.samples.designs) || []).map(function (it) {
+        return { src: it.image, title: L(it.name), no: it.no || '' };
+      });
+    } else if (group === 'sale') {
+      list = ((DATA.saleModels && DATA.saleModels.items) || []).filter(function (it) {
+        return it.image && it.status !== 'upcoming';
+      }).map(function (it) {
+        return { src: it.image, title: L(it.name), no: String(it.no || '').replace('NO.', 'No.') };
+      });
+    }
+
+    if (!list.length) return;
+    lbState.items = list;
+    lbState.index = Math.max(0, Math.min(idx, list.length - 1));
+    lbState.open = true;
+
+    var strip = $('#lbStrip');
+    strip.innerHTML = list.map(function (it, i) {
+      return '<button type="button" class="lb__th' + (i === lbState.index ? ' is-active' : '') + '" data-lb-idx="' + i + '" aria-label="' + esc(it.title) + '">' +
+        '<img src="' + esc(it.src) + '" alt="' + esc(it.title) + '"></button>';
+    }).join('');
+
+    var hasMulti = list.length > 1;
+    $('#lbPrev').hidden = !hasMulti;
+    $('#lbNext').hidden = !hasMulti;
+    $('#lbThumbPrev').hidden = !hasMulti;
+    $('#lbThumbNext').hidden = !hasMulti;
+
+    updateGalleryView();
+    var lb = $('#lightbox');
+    lb.classList.add('is-open');
+    lb.setAttribute('aria-hidden', 'false');
+    document.body.style.overflow = 'hidden';
+  }
+
+  function updateGalleryView() {
+    var list = lbState.items;
+    if (!list.length) return;
+    lbState.index = (lbState.index + list.length) % list.length;
+    var cur = list[lbState.index];
+    var img = $('#lbImg');
+    img.src = cur.src;
+    img.alt = cur.title;
+    $('#lbCap').textContent = (cur.no ? cur.no + ' · ' : '') + cur.title;
+
+    var thumbs = $$('.lb__th', $('#lbStrip'));
+    thumbs.forEach(function (th, i) {
+      var on = i === lbState.index;
+      th.classList.toggle('is-active', on);
+      if (on && th.scrollIntoView) {
+        th.scrollIntoView({ behavior: 'smooth', inline: 'center', block: 'nearest' });
+      }
+    });
+  }
+
+  function closeGallery() {
+    if (!lbState.open) return;
+    lbState.open = false;
+    var lb = $('#lightbox');
+    lb.classList.remove('is-open');
+    lb.setAttribute('aria-hidden', 'true');
+    document.body.style.overflow = '';
+  }
+
+  function stepGallery(delta) {
+    if (!lbState.open || lbState.items.length <= 1) return;
+    lbState.index += delta;
+    updateGalleryView();
+  }
+
+  document.addEventListener('click', function (e) {
+    var trigger = e.target.closest('[data-gallery]');
+    if (trigger) {
+      var grp = trigger.getAttribute('data-gallery');
+      var idx = Number(trigger.getAttribute('data-idx') || 0);
+      openGallery(grp, idx);
+      return;
+    }
+    if (e.target.closest('#lbClose') || e.target === $('#lightbox')) {
+      closeGallery();
+      return;
+    }
+    if (e.target.closest('#lbPrev') || e.target.closest('#lbThumbPrev')) {
+      stepGallery(-1);
+      return;
+    }
+    if (e.target.closest('#lbNext') || e.target.closest('#lbThumbNext')) {
+      stepGallery(1);
+      return;
+    }
+    var th = e.target.closest('[data-lb-idx]');
+    if (th) {
+      lbState.index = Number(th.getAttribute('data-lb-idx'));
+      updateGalleryView();
+    }
+  });
+
+  document.addEventListener('keydown', function (e) {
+    if (!lbState.open) return;
+    if (e.key === 'Escape') closeGallery();
+    else if (e.key === 'ArrowLeft') stepGallery(-1);
+    else if (e.key === 'ArrowRight') stepGallery(1);
+  });
+
+  /* ---------- 협업 작가 ---------- */
+  function renderCollabs(list) {
+    var cg = $('#collabGrid');
+    cg.innerHTML = (list || []).map(function (c) {
+      var name = L(c.name);
+      var discAbs = formatManwon(c.discount);
+      var desc = L(c.desc).replace(/\{discount_abs\}/g, discAbs).replace(/\{discount\}/g, won(c.discount));
+      return '<div class="ct" tabindex="0" role="button" aria-expanded="false"><div class="ct__img"><img src="' + esc(c.img) + '" alt="' + esc(name) + '" loading="lazy">' +
+        '<div class="ct__info"><p>' + br(desc) + '</p><a href="' + esc(c.link) + '" target="_blank" rel="noopener">' + esc(T('collab_link')) + '</a></div></div>' +
+        '<div class="ct__name">' + esc(name) + '</div></div>';
+    }).join('');
+  }
+  (function initCollabEvents() {
+    var cg = $('#collabGrid');
+    function closeCt() { $$('.ct.is-open', cg).forEach(function (x) { x.classList.remove('is-open'); x.setAttribute('aria-expanded', 'false'); }); }
+    function toggleCt(ct) { var open = !ct.classList.contains('is-open'); closeCt(); if (open) { ct.classList.add('is-open'); ct.setAttribute('aria-expanded', 'true'); } }
+    cg.addEventListener('click', function (e) { if (e.target.closest('a')) return; var ct = e.target.closest('.ct'); if (ct) toggleCt(ct); });
+    cg.addEventListener('keydown', function (e) { if ((e.key === 'Enter' || e.key === ' ') && e.target.classList.contains('ct')) { e.preventDefault(); toggleCt(e.target); } });
+    document.addEventListener('click', function (e) { if (!e.target.closest('.ct')) closeCt(); });
+  })();
+
+  /* ---------- 소개 & 슬롯 ---------- */
+  function ranges(ms) {
+    var out = [], s = null, p = null, u = T('month_unit');
+    ms.forEach(function (m) { if (s === null) { s = p = m; } else if (m === p + 1) { p = m; } else { out.push([s, p]); s = p = m; } });
+    if (s !== null) out.push([s, p]);
+    return out.map(function (r) { return r[0] === r[1] ? r[0] + u : r[0] + u + ' – ' + r[1] + u; }).join(', ');
+  }
+  function renderIntro(d) {
+    d = d || {};
+    var hello = esc(L(d.greeting)).replace(/(cooing)/i, '<em>$1</em>');
+    $('#introText').innerHTML = '<p class="intro__hello">' + hello + '</p><div class="intro__body">' + A(d.paragraphs).map(function (p) { return '<p>' + br(p) + '</p>'; }).join('') + '</div>';
+    setText('#slotTitle', L(d.slotTitle));
+    var sm = {}; (d.slots || []).forEach(function (s) { var m = parseInt(s.month, 10); if (m) sm[m] = s; });
+    var html = '', open = [], u = T('month_unit');
+    for (var m = 1; m <= 12; m++) {
+      var s = sm[m], st = s ? String(s.status || 'closed') : 'closed', lb = s ? L(s.label) : 'CLOSED';
+      if (st === 'open') open.push(m);
+      var cls = st === 'closed' ? 'is-closed' : st === 'open' ? 'is-open' : 'is-etc';
+      html += '<div class="mt ' + cls + '"><b>' + m + '<small>' + esc(u) + '</small></b><span>' + esc(lb || st.toUpperCase()) + '</span></div>';
+    }
+    $('#slotCal').innerHTML = html;
+    var txt = open.length ? ranges(open) : '';
+    $('#slotNow').innerHTML = open.length ? T('slot_avail_tpl').replace('{r}', txt) : T('slot_full');
+  }
+
+  /* ---------- 포스터 ---------- */
+  function renderPosters(list) {
+    list = list || [];
+    $('#filter').hidden = !list.some(function (p) { return p.gender; });
+    var activeBtn = $('#filter button[aria-pressed="true"]');
+    var curFilter = activeBtn ? activeBtn.getAttribute('data-f') : 'all';
+    var visibleIdx = 0;
+    $('#posterGrid').innerHTML = list.map(function (p) {
+      var name = L(p.name);
+      var isVis = curFilter === 'all' || p.gender === curFilter;
+      var idxAttr = isVis ? ' data-idx="' + (visibleIdx++) + '"' : '';
+      return '<article class="sc' + (isVis ? '' : ' is-hidden') + '" data-g="' + esc(p.gender || '') + '"><div class="sc__img">' + (p.forSale ? '<span class="badge">' + esc(T('badge_sale')) + '</span>' : '') +
+        '<img src="' + esc(p.image) + '" alt="' + esc(name) + '" loading="lazy" data-gallery="poster"' + idxAttr + '></div><div class="sc__meta"><div class="sc__no">' + esc(String(p.no).replace('NO.', 'No.')) + '</div><div class="sc__name">' + esc(name) + '</div><div class="sc__desc">' + esc(L(p.desc)) + '</div></div></article>';
+    }).join('');
+  }
+  $('#filter').addEventListener('click', function (e) {
+    var b = e.target.closest('button'); if (!b) return;
+    $$('#filter button').forEach(function (x) { x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); });
+    if (DATA) renderPosters(DATA.posters);
+  });
+
+  /* ---------- 표정 · 디자인 샘플 ---------- */
+  function renderSamples(s) {
+    s = s || {};
+    $('#faceGrid').innerHTML = (s.expressions || []).map(function (it, i) {
+      var name = L(it.name);
+      return '<article class="sc"><div class="sc__img"><img src="' + esc(it.image) + '" alt="' + esc(name) + '" loading="lazy" data-gallery="face" data-idx="' + i + '"></div><div class="sc__meta"><div class="sc__no">' + esc(it.no) + '</div><div class="sc__name">' + esc(name) + '</div></div></article>';
+    }).join('');
+    $('#designGrid').innerHTML = (s.designs || []).map(function (it, i) {
+      var name = L(it.name);
+      return '<article class="sc"><div class="sc__img"><img src="' + esc(it.image) + '" alt="' + esc(name) + '" loading="lazy" data-gallery="design" data-idx="' + i + '"></div><div class="sc__meta"><div class="sc__no">' + esc(it.no) + '</div><div class="sc__name">' + esc(name) + '</div><div class="sc__desc">' + esc(L(it.desc)) + '</div></div></article>';
+    }).join('');
+  }
+
+  /* ---------- 영상 ---------- */
+  var videos = [], vi = 0, videoBound = false;
+  function ytThumb(id) { return 'https://i.ytimg.com/vi/' + encodeURIComponent(id) + '/hqdefault.jpg'; }
+  function vBadge(st) { return st === 'sale' ? '<span class="badge">' + esc(T('badge_sale')) + '</span>' : (st === 'sold' || st === 'soldout') ? '<span class="badge badge--sold">' + esc(T('badge_sold')) + '</span>' : ''; }
+  function showVideo(i, play) {
+    if (!videos.length) return;
+    vi = (i + videos.length) % videos.length;
+    var v = videos[vi];
+    $('#vidFrame').innerHTML = vBadge(v.badge) + (play
+      ? '<iframe src="https://www.youtube-nocookie.com/embed/' + encodeURIComponent(v.id) + '?autoplay=1&rel=0" title="Video ' + (vi + 1) + '" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>'
+      : '<img src="' + ytThumb(v.id) + '" alt="Video ' + (vi + 1) + '" loading="lazy"><button type="button" class="vid__play" aria-label="Play"><span></span></button>');
+    $$('.vid__th').forEach(function (t, k) { t.setAttribute('aria-current', k === vi ? 'true' : 'false'); });
+  }
+  function renderVideos(list) {
+    videos = (list || []).filter(function (v) { return v && v.id; });
+    var box = $('#videoBox');
+    if (!videos.length) { box.innerHTML = ''; return; }
+    box.innerHTML = '<div class="vid"><div class="vid__frame" id="vidFrame"></div><div class="vid__list">' +
+      videos.map(function (v, k) { return '<button type="button" class="vid__th" data-vi="' + k + '" aria-label="Video ' + (k + 1) + '">' + vBadge(v.badge) + '<img src="' + ytThumb(v.id) + '" alt="" loading="lazy"><span>No.' + (k + 1) + '</span></button>'; }).join('') +
+      '</div></div>';
+    if (!videoBound) {
+      videoBound = true;
+      box.addEventListener('click', function (e) {
+        if (e.target.closest('.vid__play')) return showVideo(vi, true);
+        var d = e.target.closest('[data-vi]'); if (d) return showVideo(Number(d.getAttribute('data-vi')), true);
+      });
+    }
+    showVideo(vi, false);
+  }
+
+  /* ---------- 판매 모델 ---------- */
+  function renderSale(d) {
+    d = d || {};
+    setText('#saleTitle', L(d.title)); setText('#saleSub', L(d.subtitle));
+    var items = d.items || [];
+    if (!items.length) { if ($('#sale')) $('#sale').style.display = 'none'; return; }
+    var saleIdx = 0;
+    $('#saleGrid').innerHTML = items.map(function (it) {
+      var up = it.status === 'upcoming', sale = it.status === 'sale', name = L(it.name);
+      var b = up ? '<span class="badge badge--soon">' + esc(T('badge_soon')) + '</span>' : sale ? '<span class="badge">' + esc(T('badge_sale')) + '</span>' : '<span class="badge badge--sold">' + esc(T('badge_sold')) + '</span>';
+      var imgHtml = !it.image
+        ? '<div class="sc__soon" aria-hidden="true"></div>'
+        : '<img src="' + esc(it.image) + '" alt="' + esc(name) + '" loading="lazy" data-gallery="sale" data-idx="' + (saleIdx++) + '">';
+      var priceStr = (typeof it.price === 'number' && it.price > 0) ? formatPrice(it) : (typeof it.price === 'string' ? it.price : '');
+      return '<article class="sc"><div class="sc__img">' + b + imgHtml +
+        '</div><div class="sc__meta"><div class="sc__no">' + esc(String(it.no).replace('NO.', 'No.')) + '</div><div class="sc__name">' + esc(name) + '</div><div class="sc__desc">' + esc(L(it.desc)) + '</div>' + (priceStr ? '<div class="sc__price">' + esc(priceStr) + '</div>' : '') + '</div></article>';
+    }).join('');
+  }
+
+  /* ---------- 이벤트 (숫자 기반 자동 계산) ---------- */
+  function renderEvent(d) {
+    if (!d) return;
+    setText('[data-t="event"]', L(d.title));
+    var open = d.visibility === 'open';
+    var oldP = Number(d.oldPrice || 0);
+    var discP = Number(d.discount || -100000);
+    var finalP = d.finalPrice != null ? Number(d.finalPrice) : (oldP + discP);
+    var guides = A(d.guides).map(function (g, i) { return (i + 1) + '. ' + esc(g); }).join('<br>');
+    $('#eventBox').innerHTML =
+      '<div class="card ev__card' + (open ? '' : ' is-closed') + '"><div class="tartan" aria-hidden="true"></div><div class="ev__body">' +
+        '<div class="ev__top"><b>' + esc(L(d.cardLabel) || 'Event') + '</b>' + (L(d.status) ? '<span>' + esc(L(d.status)) + '</span>' : '') + '</div>' +
+        '<div class="ev__row"><b>' + esc(T('ev_type')) + '</b><span>' + esc(L(d.type)) + '</span></div>' +
+        '<div class="ev__row"><b>' + esc(T('ev_period')) + '</b><span>' + esc(L(d.period)) + '</span></div>' +
+        '<div class="ev__row"><b>' + esc(T('ev_content')) + '</b><div class="ev__price"><div><s>' + esc(won(oldP)) + '</s><em>' + esc(won(discP)) + '</em></div><strong>' + esc(won(finalP)) + '</strong></div></div>' +
+        '<div class="ev__row"><b>' + esc(T('ev_guide')) + '</b><span>' + guides + '</span></div>' +
+      '</div>' + (open ? '' : '<div class="ev__closed"><div><small>Event closed</small><p>' + esc(T('ev_closed')) + '</p></div></div>') + '</div>' +
+      '<div class="card nb"><div class="nb__hd"><b><i>Notice</i>' + esc(L(d.sideTitle)) + '</b>' + (L(d.sideStatus) ? '<span>' + esc(L(d.sideStatus)) + '</span>' : '') + '</div><ul>' +
+        A(d.sideNotices).map(function (n, i) { return '<li><em>' + esc(T('ev_note_idx')) + (i + 1) + '</em><span>' + esc(n) + '</span></li>'; }).join('') + '</ul></div>';
+  }
+
+  /* ---------- 공지사항 (저작권/비공개 옵션 가격 자동 연동) ---------- */
+  function getOptionPriceByKey(fieldOpts, key) {
+    var found = (fieldOpts || []).find(function (o) { return o.key === key; });
+    return found ? Number(found.price || 0) : 0;
+  }
+
+  function formatLicenseCell(price) {
+    return formatManwon(price) + ' (+10%)';
+  }
+
+  function renderNotice(d, apply) {
+    if (!d) return;
+    setText('[data-t="notice"]', L(d.title));
+    var secs = d.sections || [];
+    var copyOpts = (apply && apply.fields && apply.fields.copyrightBuy && apply.fields.copyrightBuy.options) || [];
+    var privOpts = (apply && apply.fields && apply.fields.privateUse && apply.fields.privateUse.options) || [];
+    var priv1MonthPrice = getOptionPriceByKey(privOpts, 'priv_1month');
+
+    $('#noticeNav').innerHTML = secs.map(function (s, i) { return '<button type="button" role="tab" data-tab="n' + i + '" aria-selected="' + (i === 0) + '"><i>' + pad(i + 1) + '</i>' + esc(L(s.title)) + '</button>'; }).join('');
+    $('#noticeBody').innerHTML = secs.map(function (s, i) {
+      var head = '<h4><i>' + pad(i + 1) + '</i>' + esc(L(s.title)) + '</h4>', body = '';
+      if (s.type === 'license' && s.table) {
+        var t = s.table;
+        var pLeft = t.priceLeftKey ? formatLicenseCell(getOptionPriceByKey(copyOpts, t.priceLeftKey)) : L(t.priceLeft);
+        var pLeftSub = t.priceLeftSubKey ? formatLicenseCell(getOptionPriceByKey(copyOpts, t.priceLeftSubKey)) : L(t.priceLeftSub);
+        var pRight = t.priceRightKey ? formatLicenseCell(getOptionPriceByKey(copyOpts, t.priceRightKey)) : L(t.priceRight);
+        var pRightSub = t.priceRightSubKey ? formatLicenseCell(getOptionPriceByKey(copyOpts, t.priceRightSubKey)) : L(t.priceRightSub);
+
+        body = A(s.paragraphs).map(function (p) { return '<p>' + br(p) + '</p>'; }).join('') +
+          '<div class="cp-wrap"><table class="cp"><thead><tr><th colspan="2">' + esc(L(t.header1Left)) + '</th><th colspan="2">' + esc(L(t.header1Right)) + '</th></tr>' +
+          '<tr><th>' + esc(L(t.header2Left)) + '</th><th>' + esc(L(t.header2LeftSub)) + '</th><th>' + esc(L(t.header2Right)) + '</th><th>' + esc(L(t.header2RightSub)) + '</th></tr></thead><tbody>' +
+          '<tr><td><strong>' + esc(pLeft) + '</strong></td><td><strong>' + esc(pLeftSub) + '</strong></td><td><strong>' + esc(pRight) + '</strong></td><td><strong>' + esc(pRightSub) + '</strong></td></tr>' +
+          '<tr><td colspan="2">' + br(L(t.descLeft)) + '</td><td colspan="2">' + br(L(t.descRight)) + '</td></tr></tbody></table></div>' +
+          (A(s.notes).length ? '<p class="cp-note">' + A(s.notes).map(esc).join('<br>') + '</p>' : '');
+      } else {
+        body = A(s.items).map(function (it) {
+          var txt = it.replace(/\{priv_1month\}/g, won(priv1MonthPrice));
+          return '<p' + (/^[※*]/.test(txt) ? ' class="is-note"' : '') + '>' + br(txt) + '</p>';
+        }).join('');
+      }
+      return '<div class="card nt__panel' + (i === 0 ? ' is-on' : '') + '" data-panel="n' + i + '">' + head + body + '</div>';
+    }).join('');
+  }
+
+  /* ---------- 작업 과정 ---------- */
+  function renderProcess(d) {
+    if (!d) return;
+    setText('[data-t="process"]', L(d.title));
+    var steps = A(d.steps), det = A(d.details);
+    var sum = L(d.summary).split('→').map(function (x) { return '<span>' + esc(x.trim()) + '</span>'; }).join('<i>→</i>');
+    $('#processBox').innerHTML =
+      '<ol class="ps" style="--n:' + Math.min(steps.length || 1, 6) + '" aria-label="' + esc(L(d.orderTitle)) + '">' + steps.map(function (s, i) { return '<li><i>' + (i + 1) + '</i><b>' + esc(s) + '</b></li>'; }).join('') + '</ol>' +
+      '<div class="pflow"><div><h4>' + esc(L(d.processTitle)) + '</h4>' + (L(d.summary) ? '<div class="pflow__sum">' + sum + '</div>' : '') +
+      '</div><ul>' + det.map(function (x) { return '<li>' + esc(x) + '</li>'; }).join('') + '</ul></div>';
+  }
+
+  /* ---------- 가격 + 추가 옵션 (apply.addonOptions와 단일 소스 공유) ---------- */
+  var HIDE_IN_PRICE = ['이벤트 · 할인', 'イベント・割引', 'Events & Discounts'];
+  function groupBy(list) {
+    var order = [], map = {};
+    (list || []).forEach(function (it) {
+      var g = L(it.group) || '기타';
+      if (!map[g]) { map[g] = []; order.push(g); }
+      map[g].push(it);
+    });
+    return order.map(function (g) { return { name: g, items: map[g] }; });
+  }
+  function renderPrice(menu, apply) {
+    var bases = (apply && apply.baseOptions) || [];
+    $('#plans').innerHTML = bases.map(function (o) {
+      var hot = /이벤트|イベント|Event/i.test(L(o.title));
+      var tags = L(o.description).split(/[,、]\s*/).filter(Boolean);
+      return '<article class="plan' + (hot ? ' plan--hot' : '') + '">' + (hot ? '<div class="tartan" aria-hidden="true"></div>' : '') +
+        '<span class="plan__tag">' + (hot ? 'EVENT' : esc(T('base_tag'))) + '</span><h3>' + esc(L(o.title)) + '</h3>' +
+        (tags.length ? '<ul>' + tags.map(function (t) { return '<li>' + esc(t) + '</li>'; }).join('') + '</ul>' : '') +
+        '<div class="plan__price">' + esc(formatPrice(o)) + '</div></article>';
+    }).join('');
+    if (!menu) return;
+    setText('[data-t="menu"]', L(menu.title));
+    $('#menuSub').textContent = L(menu.subtitle);
+
+    var addonList = (apply && apply.addonOptions) || (menu && menu.items) || [];
+    $('#menuBox').innerHTML = groupBy(addonList).filter(function (g) { return HIDE_IN_PRICE.indexOf(g.name) < 0; }).map(function (g) {
+      return '<div class="grp"><div class="grp__hd"><b>' + esc(g.name) + '</b><span>' + g.items.length + ' items</span></div>' +
+        g.items.map(function (it) {
+          var det = A(it.details).join(' · ');
+          return '<div class="gi"><div class="gi__line"><b>' + esc(L(it.title)) + '</b><span>' + esc(formatPrice(it)) + '</span></div>' + (det ? '<p>' + esc(det) + '</p>' : '') + '</div>';
+        }).join('') + '</div>';
+    }).join('');
+  }
+
+  (function initPriceToggle() {
+    var btn = $('#priceAddonToggle'), box = $('#menuBox');
+    function toggle() {
+      var open = btn.getAttribute('aria-expanded') === 'true';
+      btn.setAttribute('aria-expanded', open ? 'false' : 'true');
+      box.classList.toggle('is-collapsed', open);
+      btn.querySelector('.toggle-lbl').textContent = open ? T('btn_unfold') : T('btn_fold');
+    }
+    btn.addEventListener('click', toggle);
+    btn.addEventListener('keydown', function (e) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); toggle(); } });
+  })();
+
+  /* ---------- 신청 양식 (collabs 자동 연동 & 가격 자동 포맷) ---------- */
+  var AP = null, applyBound = false;
+  var st = { base: -1, biz: -1, face: {}, addon: {}, addonOpen: true, form: { nickname: '', platform: '', debutDate: '', appearance: '', etc: '', collab: '-1', copy: '-1', priv: '-1' } };
+
+  function buildCollabOptions(d, collabs) {
+    var f = (d && d.fields && d.fields.collabArtist) || {};
+    if (f.options && f.options.length) return f.options;
+    var list = (collabs || []).map(function (c) {
+      return {
+        title: c.applyTitle || c.name,
+        price: Number(c.discount || 0),
+        outputLabel: c.outputLabel || L(c.applyTitle || c.name)
+      };
+    });
+    if (f.noneOption) list.push(f.noneOption);
+    return list;
+  }
+
+  function saveFormState() {
+    if (!$('#nickname')) return;
+    st.form.nickname = $('#nickname').value;
+    st.form.platform = $('#platform').value;
+    st.form.debutDate = $('#debutDate').value;
+    st.form.appearance = $('#appearance').value;
+    st.form.etc = $('#etc').value;
+    st.form.collab = $('#collabArtist').value;
+    st.form.copy = $('#copyrightBuy').value;
+    st.form.priv = $('#privateUse').value;
+  }
+
+  function sel(id, options, curVal) {
+    return '<select class="inp" id="' + id + '"><option value="-1">' + esc(T('ap_sel_ph')) + '</option>' +
+      (options || []).map(function (o, i) {
+        var s = String(i) === String(curVal) ? ' selected' : '';
+        var pStr = formatPrice(o, { hideZero: true, bracket: true });
+        return '<option value="' + i + '"' + s + '>' + esc(L(o.title)) + (pStr ? ' ' + esc(pStr) : '') + '</option>';
+      }).join('') + '</select>';
+  }
+
+  function renderApply(d, collabs) {
+    if (!d) return;
+    saveFormState();
+    AP = d;
+    var f = d.fields || {};
+    var collabOpts = buildCollabOptions(d, collabs);
+    AP._collabOpts = collabOpts;
+
+    setText('[data-t="apply"]', L(d.title));
+    if (L(d.subtitle)) $('#applySub').textContent = L(d.subtitle);
+    var biz = (f.businessType && f.businessType.options) || [];
+    var addIdx = (d.addonOptions || []).map(function (o, i) { var c = Object.assign({}, o); c._i = i; return c; });
+    $('#applyBox').innerHTML =
+      '<div class="od__main">' +
+        '<div class="card ob"><div class="ob__ttl"><i>01</i>' + esc(T('ap_01')) + '</div><div class="fg">' +
+          '<div class="fd"><label for="nickname">' + esc(T('ap_nick')) + '</label><input class="inp" id="nickname" value="' + esc(st.form.nickname) + '" placeholder="' + esc(T('ap_nick_ph')) + '"></div>' +
+          '<div class="fd"><label for="platform">' + esc(T('ap_plat')) + '</label><input class="inp" id="platform" value="' + esc(st.form.platform) + '" placeholder="' + esc(T('ap_plat_ph')) + '"></div>' +
+          '<div class="fd"><label for="debutDate">' + esc(T('ap_debut')) + '</label><input class="inp" id="debutDate" value="' + esc(st.form.debutDate) + '" placeholder="' + esc(T('ap_debut_ph')) + '"></div>' +
+          '<div class="fd"><label for="collabArtist">' + esc(T('ap_collab')) + '</label>' + sel('collabArtist', collabOpts, st.form.collab) + '</div>' +
+          (biz.length ? '<div class="fd full"><span>' + esc(T('ap_biz')) + '</span><div class="chips" id="bizChips">' + biz.map(function (o, i) { return '<button type="button" data-biz="' + i + '" aria-pressed="' + (st.biz === i) + '">' + esc(L(o.title)) + '</button>'; }).join('') + '</div></div>' : '') +
+          '<div class="fd full"><label for="appearance">' + esc(T('ap_look')) + '</label><textarea class="inp" id="appearance" placeholder="' + esc(T('ap_look_ph')) + '">' + esc(st.form.appearance) + '</textarea></div>' +
+          '<div class="fd"><label for="copyrightBuy">' + esc(T('ap_copy')) + '</label>' + sel('copyrightBuy', f.copyrightBuy && f.copyrightBuy.options, st.form.copy) + '</div>' +
+          '<div class="fd"><label for="privateUse">' + esc(T('ap_priv')) + '</label>' + sel('privateUse', f.privateUse && f.privateUse.options, st.form.priv) + '</div>' +
+        '</div></div>' +
+        '<div class="card ob"><div class="ob__ttl"><i>02</i>' + esc(T('ap_02')) + ' <small>' + esc(T('ap_req')) + '</small></div><div class="bases">' +
+          (d.baseOptions || []).map(function (o, i) { return '<button type="button" class="bc" data-base="' + i + '" aria-pressed="' + (st.base === i) + '"><b>' + esc(L(o.title)) + '</b>' + (L(o.description) ? '<p>' + esc(L(o.description)) + '</p>' : '') + '<strong>' + esc(formatPrice(o)) + '</strong></button>'; }).join('') +
+        '</div></div>' +
+        ((d.faceOptions || []).length ? '<div class="card ob"><div class="ob__ttl"><i>03</i>' + esc(T('ap_03')) + '</div><p class="ob__hint">' + esc(T('ap_03_h')) + '</p><div class="fchips">' +
+          d.faceOptions.map(function (o, i) { return '<label class="fchip"><input type="checkbox" data-face="' + i + '"' + (st.face[i] ? ' checked' : '') + '><span>' + esc(L(o.title)) + (Number(o.price) ? ' ' + won(o.price) : '') + '</span></label>'; }).join('') + '</div></div>' : '') +
+        (addIdx.length ? '<div class="card ob">' +
+          '<div class="ob__ttl is-toggle" id="applyAddonToggle" role="button" tabindex="0" aria-expanded="' + st.addonOpen + '" aria-controls="applyAddonBody">' +
+            '<span class="ob__ttl-l"><i>04</i>' + esc(T('ap_04')) + '</span>' +
+            '<span class="toggle-pill"><span class="toggle-lbl">' + esc(st.addonOpen ? T('btn_fold') : T('btn_unfold')) + '</span> <i>▼</i></span>' +
+          '</div>' +
+          '<div class="addon-body' + (st.addonOpen ? '' : ' is-collapsed') + '" id="applyAddonBody"><p class="ob__hint">' + esc(T('ap_04_h')) + '</p>' +
+          groupBy(addIdx).map(function (g) {
+            return '<div class="agrp"><p>' + esc(g.name) + '</p><div class="ckg">' + g.items.map(function (o) { return '<label class="ck"><input type="checkbox" data-addon="' + o._i + '"' + (st.addon[o._i] ? ' checked' : '') + '><span>' + esc(L(o.title)) + '</span><em>' + esc(formatPrice(o, { hideZero: true })) + '</em></label>'; }).join('') + '</div></div>';
+          }).join('') + '</div></div>' : '') +
+        '<div class="card ob"><div class="ob__ttl"><i>05</i>' + esc(T('ap_05')) + '</div><div class="fd"><textarea class="inp" id="etc" placeholder="' + esc(T('ap_05_ph')) + '" aria-label="' + esc(T('ap_05')) + '">' + esc(st.form.etc) + '</textarea></div></div>' +
+      '</div>' +
+      '<aside class="rc" aria-label="' + esc(T('rc_title')) + '"><div class="tartan" aria-hidden="true"></div>' +
+        '<div class="rc__hd"><b><i>Order</i>' + esc(T('rc_title')) + '</b><p>' + esc(T('rc_sub')) + '</p></div>' +
+        '<div class="rc__list" id="rcList"></div>' +
+        '<div class="rc__tot"><b>' + esc(T('rc_tot')) + '</b><strong id="rcTotal">₩0</strong></div>' +
+        '<div class="rc__btns"><span class="rc__toast" id="rcToast">' + esc(T('rc_toast')) + '</span><button type="button" class="rc__reset" id="rcReset">' + esc(T('rc_reset')) + '</button><button type="button" class="rc__copy" id="rcCopy">' + esc(T('rc_copy')) + '</button></div>' +
+        '<div class="rc__txt"><small>' + esc(T('rc_txt')) + '</small><textarea id="rcText" readonly aria-label="' + esc(T('rc_txt')) + '"></textarea></div>' +
+      '</aside>';
+    if (!applyBound) { applyBound = true; bindApply(); }
+    update();
+  }
+
+  function opt(id, options) {
+    var el = $('#' + id), i = el ? Number(el.value) : -1, o = options && options[i];
+    return o ? { label: L(o.outputLabel) || L(o.title), title: L(o.title), price: Number(o.price) || 0 } : null;
+  }
+  function val(id, fb) { var el = $('#' + id); return (el && el.value.trim()) || fb; }
+  function update() {
+    if (!AP) return;
+    var f = AP.fields || {}, rows = [], total = 0;
+    var base = st.base > -1 ? AP.baseOptions[st.base] : null;
+    if (base) rows.push({ k: T('ap_02'), n: L(base.title), p: Number(base.price) || 0 });
+    var ca = opt('collabArtist', AP._collabOpts), cr = opt('copyrightBuy', f.copyrightBuy && f.copyrightBuy.options), pv = opt('privateUse', f.privateUse && f.privateUse.options);
+    if (ca && ca.price) rows.push({ k: T('ap_collab'), n: ca.title, p: ca.price });
+    if (cr && cr.price) rows.push({ k: T('ap_copy'), n: cr.title, p: cr.price });
+    if (pv && pv.price) rows.push({ k: T('ap_priv'), n: pv.title, p: pv.price });
+    var faces = [], adds = [];
+    (AP.faceOptions || []).forEach(function (o, i) { if (st.face[i]) { faces.push(L(o.outputLabel) || L(o.title)); if (Number(o.price)) rows.push({ k: T('ap_03'), n: L(o.title), p: Number(o.price) }); } });
+    (AP.addonOptions || []).forEach(function (o, i) { if (st.addon[i]) { adds.push(L(o.outputLabel) || L(o.title)); rows.push({ k: T('ap_04'), n: L(o.title), p: Number(o.price) || 0 }); } });
+    rows.forEach(function (r) { total += r.p; });
+    $('#rcList').innerHTML = rows.length ? rows.map(function (r) { return '<div class="rc__row"><span><small>' + esc(r.k) + '</small>' + esc(r.n) + '</span><b>' + won(r.p) + '</b></div>'; }).join('') : '<p class="rc__empty">' + esc(T('rc_empty')) + '</p>';
+    $('#rcTotal').textContent = won(total);
+    var bizO = st.biz > -1 ? f.businessType.options[st.biz] : null;
+    var fbCollab = L(f.collabArtist && f.collabArtist.defaultValue) || '없음', fbCopy = L(f.copyrightBuy && f.copyrightBuy.defaultValue) || '미선택', fbPriv = L(f.privateUse && f.privateUse.defaultValue) || '미선택';
+    $('#rcText').value = '안녕하세요. 신청 문의드립니다.\n\n' +
+      '1) 방송 닉네임: ' + val('nickname', '미작성') + '\n' +
+      '2) 기업세 / 개인세: ' + (bizO ? (L(bizO.outputLabel) || L(bizO.title)) : '미선택') + '\n' +
+      '3) 캐릭터 외관 설정: ' + val('appearance', '미작성') + '\n' +
+      '4) 선택 합계: ' + won(total) + '\n' +
+      '5) 방송 플랫폼 & 닉네임: ' + val('platform', '미작성') + '\n' +
+      '6) 협업작가 선택: ' + (ca ? ca.label : fbCollab) + '\n' +
+      '7) 데뷔 예정일: ' + val('debutDate', '미작성') + '\n' +
+      '8) 저작권 구매항목: ' + (cr ? cr.label : fbCopy) + '\n' +
+      '9) 비공개 항목: ' + (pv ? pv.label : fbPriv) + '\n' +
+      '10) 기본 옵션: ' + (base ? (L(base.outputLabel) || L(base.title)) : '없음') + '\n' +
+      '11) 추가 옵션: ' + (adds.length ? adds.join(', ') : '없음') + '\n' +
+      '12) 표정 옵션: ' + (faces.length ? faces.join(', ') : '없음') + '\n' +
+      '13) 기타 문의내용: ' + val('etc', '없음') + '\n\n감사합니다!';
+  }
+
+  function bindApply() {
+    var box = $('#applyBox');
+    box.addEventListener('input', update);
+    box.addEventListener('change', function (e) {
+      var t = e.target;
+      if (t.hasAttribute('data-face')) st.face[t.getAttribute('data-face')] = t.checked;
+      if (t.hasAttribute('data-addon')) st.addon[t.getAttribute('data-addon')] = t.checked;
+      update();
+    });
+    box.addEventListener('click', function (e) {
+      var tog = e.target.closest('#applyAddonToggle');
+      if (tog) {
+        st.addonOpen = !st.addonOpen;
+        tog.setAttribute('aria-expanded', st.addonOpen ? 'true' : 'false');
+        $('#applyAddonBody').classList.toggle('is-collapsed', !st.addonOpen);
+        tog.querySelector('.toggle-lbl').textContent = st.addonOpen ? T('btn_fold') : T('btn_unfold');
+        return;
+      }
+      if (e.target.closest('#rcReset')) {
+        st = { base: -1, biz: -1, face: {}, addon: {}, addonOpen: st.addonOpen, form: { nickname: '', platform: '', debutDate: '', appearance: '', etc: '', collab: '-1', copy: '-1', priv: '-1' } };
+        $$('input.inp, textarea.inp', box).forEach(function (x) { x.value = ''; });
+        $$('select.inp', box).forEach(function (x) { x.value = '-1'; });
+        $$('input[type="checkbox"]', box).forEach(function (x) { x.checked = false; });
+        $$('[aria-pressed]', box).forEach(function (x) { x.setAttribute('aria-pressed', 'false'); });
+        update();
+        return;
+      }
+      if (e.target.closest('#rcCopy')) {
+        var ta = $('#rcText'), toast = $('#rcToast');
+        function done() { toast.classList.add('is-on'); clearTimeout(done.t); done.t = setTimeout(function () { toast.classList.remove('is-on'); }, 1800); }
+        function fallback() { ta.removeAttribute('readonly'); ta.select(); try { document.execCommand('copy'); } catch (err) {} ta.setAttribute('readonly', ''); window.getSelection().removeAllRanges(); done(); }
+        if (navigator.clipboard && window.isSecureContext) navigator.clipboard.writeText(ta.value).then(done, fallback); else fallback();
+        return;
+      }
+      var b = e.target.closest('[data-base]');
+      if (b) { var i = Number(b.getAttribute('data-base')); st.base = st.base === i ? -1 : i; $$('[data-base]', box).forEach(function (x) { x.setAttribute('aria-pressed', Number(x.getAttribute('data-base')) === st.base ? 'true' : 'false'); }); update(); return; }
+      var z = e.target.closest('[data-biz]');
+      if (z) { var j = Number(z.getAttribute('data-biz')); st.biz = st.biz === j ? -1 : j; $$('[data-biz]', box).forEach(function (x) { x.setAttribute('aria-pressed', Number(x.getAttribute('data-biz')) === st.biz ? 'true' : 'false'); }); update(); }
+    });
+  }
+
+  /* ---------- 전체 렌더링 ---------- */
+  function renderAll() {
+    if (!DATA) return;
+    applyStaticI18n();
+    [
+      function () { renderIntro(DATA.intro); },
+      function () { renderPosters(DATA.posters); },
+      function () { renderVideos(DATA.videos); },
+      function () { renderSale(DATA.saleModels); },
+      function () { renderSamples(DATA.samples); },
+      function () { renderEvent(DATA.event); },
+      function () { renderNotice(DATA.notice, DATA.apply); },
+      function () { renderProcess(DATA.process); },
+      function () { renderCollabs(DATA.collabs); },
+      function () { renderPrice(DATA.menu, DATA.apply); },
+      function () { renderApply(DATA.apply, DATA.collabs); }
+    ].forEach(function (fn) { try { fn(); } catch (e) { console.error(e); } });
+  }
+
+  /* ---------- content.json 로드 ---------- */
+  fetch('content.json')
+    .then(function (res) {
+      if (!res.ok) throw new Error('HTTP ' + res.status);
+      return res.json();
+    })
+    .then(function (json) {
+      DATA = json;
+      renderAll();
+    })
+    .catch(function (err) {
+      console.error('content.json 로드 실패:', err);
+      $('#introText').innerHTML = '<p class="intro__hello">content.json 파일을 불러오지 못했습니다.</p><div class="intro__body"><p>로컬 서버(Live Server 등) 환경에서 실행하거나, 같은 폴더에 <b>content.json</b> 파일이 있는지 확인해 주세요.</p></div>';
+    });
+})();
+</script>
+</body>
+</html>
