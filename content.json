@@ -34,7 +34,7 @@
     },
     "slots": [
       { "month": "1", "status": "closed", "label": "CLOSED" },
-      { "month": "2", "status": "closed", "label": "CLOSED" },
+      { "month": "2", "status": "open", "label": "OPEN" },
       { "month": "3", "status": "open", "label": "OPEN" },
       { "month": "4", "status": "open", "label": "OPEN" },
       { "month": "5", "status": "open", "label": "OPEN" },
